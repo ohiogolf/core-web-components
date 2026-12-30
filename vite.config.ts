@@ -15,6 +15,16 @@ function apiMock(): Plugin {
         res.end(readFileSync(resolve(fixtures, "metros.json")));
       });
 
+      server.middlewares.use("/api/zip-centroids.json", (_req, res) => {
+        res.setHeader("Content-Type", "application/json");
+        res.end(readFileSync(resolve(fixtures, "zip-centroids.json")));
+      });
+
+      server.middlewares.use("/api/events/search.json", (_req, res) => {
+        res.setHeader("Content-Type", "application/json");
+        res.end(readFileSync(resolve(fixtures, "events-search.json")));
+      });
+
       server.middlewares.use("/api/clubs/search.json", (_req, res) => {
         res.setHeader("Content-Type", "application/json");
         res.end(readFileSync(resolve(fixtures, "clubs-search.json")));
