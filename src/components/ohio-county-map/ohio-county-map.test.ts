@@ -322,6 +322,50 @@ describe("OhioCountyMap", () => {
     });
   });
 
+  describe("county attribute", () => {
+    it("selects the county on load and reports it", async () => {
+      const handler = vi.fn();
+      document.addEventListener("county-selected", handler);
+      try {
+        const el = await mountMap({ "selection-mode": "county", county: "Licking" });
+
+        await vi.waitFor(() => {
+          expect(handler).toHaveBeenCalledOnce();
+        }, { timeout: 500 });
+
+        expect((handler.mock.calls[0][0] as CustomEvent).detail).toEqual({
+          county: "Licking",
+          regionId: "oga",
+          regionName: "Ohio Golf Association",
+        });
+        const selected = el.shadowRoot!.querySelectorAll(".selected");
+        expect([...selected].map((p) => p.getAttribute("data-county"))).toEqual(["Licking"]);
+      } finally {
+        document.removeEventListener("county-selected", handler);
+      }
+    });
+
+    it("moves the selection and hides a clicked county's tooltip when changed", async () => {
+      const el = await mountMap({ "selection-mode": "county" });
+      const hamilton = el.shadowRoot!.querySelector('[data-county="Hamilton"]') as SVGPathElement;
+      hamilton.dispatchEvent(new MouseEvent("click", { clientX: 100, clientY: 100 }));
+      const tooltip = el.shadowRoot!.querySelector(".tooltip") as HTMLDivElement;
+      expect(tooltip.classList.contains("visible")).toBe(true);
+
+      el.setAttribute("county", "Summit");
+
+      expect(tooltip.classList.contains("visible")).toBe(false);
+      const selected = el.shadowRoot!.querySelectorAll(".selected");
+      expect([...selected].map((p) => p.getAttribute("data-county"))).toEqual(["Summit"]);
+    });
+
+    it("ignores a name that is not an Ohio county", async () => {
+      const el = await mountMap({ "selection-mode": "county" });
+      el.setAttribute("county", "Allegheny");
+      expect(el.shadowRoot!.querySelectorAll(".selected").length).toBe(0);
+    });
+  });
+
   describe("error state", () => {
     it("sets data-state to error when fetch fails", async () => {
       const { fetchMetros } = await import("../../lib/api-client");
