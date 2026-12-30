@@ -1,0 +1,4977 @@
+{
+  "events": [
+    {
+      "id": 2599,
+      "name": "Mid Amateur Championship",
+      "organization_name": "CDGA",
+      "starts_on": "2026-04-20",
+      "ends_on": "2026-04-21",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-04-14T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/588704?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI1NSwicHVyIjoiYmxvYl9pZCJ9fQ==--11ab97198d5f196926fb15abc76d0cf7d3e75bbb/2026%20CDGA%20Stroke%20Play%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/588704?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 772,
+          "name": "Jefferson Country Club",
+          "short_name": "Jefferson CC",
+          "city": "Blacklick",
+          "state": "OH",
+          "latitude": 40.0124974,
+          "longitude": -82.81825219999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2600,
+      "name": "Senior Championship",
+      "organization_name": "CDGA",
+      "starts_on": "2026-04-20",
+      "ends_on": "2026-04-21",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 55,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-04-14T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/588704?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI1NywicHVyIjoiYmxvYl9pZCJ9fQ==--75ee1c135d5651349a0f5c9070a702a06f72da73/2026%20CDGA%20Stroke%20Play%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/588704?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 772,
+          "name": "Jefferson Country Club",
+          "short_name": "Jefferson CC",
+          "city": "Blacklick",
+          "state": "OH",
+          "latitude": 40.0124974,
+          "longitude": -82.81825219999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2601,
+      "name": "Super Senior Championship",
+      "organization_name": "CDGA",
+      "starts_on": "2026-04-20",
+      "ends_on": "2026-04-21",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 65,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-04-14T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/588704?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI1OCwicHVyIjoiYmxvYl9pZCJ9fQ==--b8b6a04c81f6da88aa6fe9239d46452ae2b34fd7/2026%20CDGA%20Stroke%20Play%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/588704?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 772,
+          "name": "Jefferson Country Club",
+          "short_name": "Jefferson CC",
+          "city": "Blacklick",
+          "state": "OH",
+          "latitude": 40.0124974,
+          "longitude": -82.81825219999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2770,
+      "name": "2026 Clash at Winton Woods & FCG World Qualifier",
+      "organization_name": "GCGA",
+      "starts_on": "2026-04-25",
+      "ends_on": "2026-04-26",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": 18,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-01T17:02:00Z",
+      "registration_ends_at": "2026-04-19T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5736410",
+      "entry_form_url": "https://www.golfgenius.com/pages/5736410",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5736421",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2741,
+      "name": "Scratch Stroke Play #1 + MP Qualifier",
+      "organization_name": "NOGA",
+      "starts_on": "2026-04-27",
+      "ends_on": "2026-04-27",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-06T04:01:00Z",
+      "registration_ends_at": "2026-04-21T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/aa8c962b-667f-46c7-8179-517f718b88f8",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/aa8c962b-667f-46c7-8179-517f718b88f8",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5767362",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 827,
+          "name": "Congress Lake Club",
+          "short_name": "Congress Lake Club",
+          "city": "Hartville",
+          "state": "OH",
+          "latitude": 40.9752904,
+          "longitude": -81.3242588
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2755,
+      "name": "U.S. Open Local Qualifying",
+      "organization_name": "GCGA",
+      "starts_on": "2026-04-27",
+      "ends_on": "2026-04-27",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2026-02-18T14:00:00Z",
+      "registration_ends_at": "2026-04-08T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5721416",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 1468,
+          "name": "Four Bridges Country Club",
+          "short_name": "Four Bridges CC",
+          "city": "Liberty Township",
+          "state": "OH",
+          "latitude": 39.3773378,
+          "longitude": -84.34754389999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2409,
+      "name": "U.S. Senior Open Local Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2026-04-27",
+      "ends_on": "2026-04-27",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": 50,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2026-02-17T14:00:00Z",
+      "registration_ends_at": "2026-03-25T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://2026ussenioropenlocalqualifying.golfgenius.com",
+      "cancelled": false,
+      "notice": "Must Register through the USGA website",
+      "clubs": [
+        {
+          "id": 750,
+          "name": "Worthington Hills Country Club",
+          "short_name": "Worthington Hills CC",
+          "city": "Worthington",
+          "state": "OH",
+          "latitude": 40.123952,
+          "longitude": -83.04611899999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2731,
+      "name": "U.S. Open Local Qualifying",
+      "organization_name": "NOGA",
+      "starts_on": "2026-04-28",
+      "ends_on": "2026-04-28",
+      "usga": true,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2026-02-18T14:00:00Z",
+      "registration_ends_at": "2026-04-08T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5715400",
+      "cancelled": false,
+      "notice": "Must Register through the USGA website",
+      "clubs": [
+        {
+          "id": 757,
+          "name": "Findlay Country Club",
+          "short_name": "Findlay CC",
+          "city": "Findlay",
+          "state": "OH",
+          "latitude": 41.046355,
+          "longitude": -83.62335
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2748,
+      "name": "Doubles Golf Qualifier",
+      "organization_name": "NOGA",
+      "starts_on": "2026-05-04",
+      "ends_on": "2026-05-04",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-13T11:00:00Z",
+      "registration_ends_at": "2026-04-28T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/19ed9bbb-38c7-4dc8-aa9a-8f3698cb7190",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/19ed9bbb-38c7-4dc8-aa9a-8f3698cb7190",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5767398",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 993,
+          "name": "Eagle Creek Golf Club",
+          "short_name": "Eagle Creek GC",
+          "city": "Norwalk",
+          "state": "OH",
+          "latitude": 41.20612089999999,
+          "longitude": -82.6144207
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2410,
+      "name": "U.S. Women's Open Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2026-05-04",
+      "ends_on": "2026-05-04",
+      "usga": true,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2026-02-11T14:00:00Z",
+      "registration_ends_at": "2026-04-01T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://2026uswomensopenfinalqualifying.golfgenius.com",
+      "cancelled": false,
+      "notice": "Must Register through the USGA website",
+      "clubs": [
+        {
+          "id": 760,
+          "name": "New Albany Country Club",
+          "short_name": "New Albany CC",
+          "city": "New Albany",
+          "state": "OH",
+          "latitude": 40.0685571,
+          "longitude": -82.82880449999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2732,
+      "name": "U.S. Adaptive Open Qualifying",
+      "organization_name": "NOGA",
+      "starts_on": "2026-05-06",
+      "ends_on": "2026-05-06",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 36.4,
+      "registration_starts_at": "2026-02-10T14:00:00Z",
+      "registration_ends_at": "2026-04-08T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5687722",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 774,
+          "name": "Portage Country Club",
+          "short_name": "Portage CC",
+          "city": "Akron",
+          "state": "OH",
+          "latitude": 41.1043568,
+          "longitude": -81.54847860000001
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2416,
+      "name": "Women's Two Person Scramble",
+      "organization_name": "CDGA",
+      "starts_on": "2026-05-07",
+      "ends_on": "2026-05-07",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-01T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/591892?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI1NCwicHVyIjoiYmxvYl9pZCJ9fQ==--8729aeb8504033adf222f444dd4bbd8ce743c16d/2026%20CDGA%20Womens%20Two%20Person%20Scramble%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/591892?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 822,
+          "name": "Pinnacle Golf Club",
+          "short_name": "Pinnacle GC",
+          "city": "Grove City",
+          "state": "OH",
+          "latitude": 39.8634316,
+          "longitude": -83.0433204
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2408,
+      "name": "U.S. Open Local Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2026-05-11",
+      "ends_on": "2026-05-11",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2026-02-18T14:00:00Z",
+      "registration_ends_at": "2026-04-08T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://2026usopenlocalqualifying.golfgenius.com",
+      "cancelled": false,
+      "notice": "Must Register through the USGA website",
+      "clubs": [
+        {
+          "id": 808,
+          "name": "Scioto Reserve Country Club",
+          "short_name": "Scioto Reserve CC",
+          "city": "Powell",
+          "state": "OH",
+          "latitude": 40.2016975,
+          "longitude": -83.1265828
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2733,
+      "name": "U.S. Open Local Qualifying",
+      "organization_name": "NOGA",
+      "starts_on": "2026-05-12",
+      "ends_on": "2026-05-12",
+      "usga": true,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2026-02-18T14:00:00Z",
+      "registration_ends_at": "2026-04-08T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5560264",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 1586,
+          "name": "Weymouth Country Club",
+          "short_name": "Weymouth CC",
+          "city": "Medina",
+          "state": "OH",
+          "latitude": 41.1689365,
+          "longitude": -81.81569669999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2749,
+      "name": "Net Four Ball Series #1 + MP Qualifier",
+      "organization_name": "NOGA",
+      "starts_on": "2026-05-14",
+      "ends_on": "2026-05-14",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-23T11:00:00Z",
+      "registration_ends_at": "2026-05-08T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/2d287769-a864-43db-af5c-c9c207b68060",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/2d287769-a864-43db-af5c-c9c207b68060",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5767226",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1025,
+          "name": "The Lake Club",
+          "short_name": "Lake Club",
+          "city": "Poland",
+          "state": "OH",
+          "latitude": 40.96622929999999,
+          "longitude": -80.6278751
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2417,
+      "name": "Spring Old Pal Scramble",
+      "organization_name": "CDGA",
+      "starts_on": "2026-05-14",
+      "ends_on": "2026-05-14",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-08T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/588639?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI1NiwicHVyIjoiYmxvYl9pZCJ9fQ==--8e77bd918a6305dd286fd7972f08b06b483e7d5a/2026%20CDGA%20Spring%20Old%20Pal%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/588639?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 742,
+          "name": "Medallion Club",
+          "short_name": "Medallion Club",
+          "city": "Westerville",
+          "state": "OH",
+          "latitude": 40.16646,
+          "longitude": -82.891083
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2756,
+      "name": "24th Metropolitan Four-Ball Championship",
+      "organization_name": "GCGA",
+      "starts_on": "2026-05-18",
+      "ends_on": "2026-05-19",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-01T16:30:00Z",
+      "registration_ends_at": "2026-05-12T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5721737",
+      "entry_form_url": "https://www.golfgenius.com/pages/5721737",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5721745",
+      "cancelled": false,
+      "notice": "Due to anticipated demand for this event, all players/teams who register will be placed on a waitlist.\nPriority registration will be given to those teams who have participated in this event in the past 2 years until January 31st.",
+      "clubs": [
+        {
+          "id": 837,
+          "name": "Coldstream Country Club",
+          "short_name": "Coldstream CC",
+          "city": "Cincinnati",
+          "state": "OH",
+          "latitude": 39.048071,
+          "longitude": -84.346715
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2742,
+      "name": "Scratch Four Ball #1 + MP Qualifier",
+      "organization_name": "NOGA",
+      "starts_on": "2026-05-20",
+      "ends_on": "2026-05-20",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-04-29T11:00:00Z",
+      "registration_ends_at": "2026-05-14T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/d1f03cb2-2827-4c21-9d8b-4ef12ab510d4",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/d1f03cb2-2827-4c21-9d8b-4ef12ab510d4",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5767337",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 797,
+          "name": "Shady Hollow Country Club",
+          "short_name": "Shady Hollow CC",
+          "city": "Massillon",
+          "state": "OH",
+          "latitude": 40.851435,
+          "longitude": -81.4941429
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2401,
+      "name": "Ohio Amateur Qualifier",
+      "organization_name": "OGA",
+      "starts_on": "2026-05-26",
+      "ends_on": "2026-05-26",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-18T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5915236",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjQ4NSwicHVyIjoiYmxvYl9pZCJ9fQ==--17d7b3bd94d7ac23b759e0a7d4b0a2733d141200/2026%20Ohio%20Amateur%20Entry%20Information.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5915057",
+      "cancelled": false,
+      "notice": "South Course",
+      "clubs": [
+        {
+          "id": 834,
+          "name": "NCR Country Club",
+          "short_name": "NCR CC",
+          "city": "Dayton",
+          "state": "OH",
+          "latitude": 39.682602,
+          "longitude": -84.18807799999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2501,
+      "name": "Ohio Amateur Qualifier",
+      "organization_name": "OGA",
+      "starts_on": "2026-05-26",
+      "ends_on": "2026-05-26",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-18T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5915236",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjQ4NSwicHVyIjoiYmxvYl9pZCJ9fQ==--17d7b3bd94d7ac23b759e0a7d4b0a2733d141200/2026%20Ohio%20Amateur%20Entry%20Information.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5915050",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1014,
+          "name": "Fairlawn Country Club",
+          "short_name": "Fairlawn CC",
+          "city": "Akron",
+          "state": "OH",
+          "latitude": 41.1242696,
+          "longitude": -81.5906182
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2757,
+      "name": "86th Northern Kentucky Amateur Championship",
+      "organization_name": "GCGA",
+      "starts_on": "2026-05-26",
+      "ends_on": "2026-05-28",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-01T16:34:00Z",
+      "registration_ends_at": "2026-05-19T15:35:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5721772",
+      "entry_form_url": "https://www.golfgenius.com/pages/5721772",
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 2053,
+          "name": "Summit Hills Country Club",
+          "short_name": "Summit Hills CC",
+          "city": "Crestview Hills",
+          "state": "KY",
+          "latitude": 39.01718090000001,
+          "longitude": -84.5720461
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2750,
+      "name": "Net Stroke Play + MP Qualifier",
+      "organization_name": "NOGA",
+      "starts_on": "2026-05-28",
+      "ends_on": "2026-05-28",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-05-07T11:00:00Z",
+      "registration_ends_at": "2026-05-22T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/f1de0bfc-c4fb-48b6-8d7a-4088aed0c9b9",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/f1de0bfc-c4fb-48b6-8d7a-4088aed0c9b9",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5767318",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1212,
+          "name": "Oberlin Golf Club",
+          "short_name": "Oberlin GC",
+          "city": "Oberlin",
+          "state": "OH",
+          "latitude": 41.284318,
+          "longitude": -82.24029999999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2896,
+      "name": "Ohio Amateur Qualifier",
+      "organization_name": "OGA",
+      "starts_on": "2026-05-28",
+      "ends_on": "2026-05-28",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-18T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5915236",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjQ4NSwicHVyIjoiYmxvYl9pZCJ9fQ==--17d7b3bd94d7ac23b759e0a7d4b0a2733d141200/2026%20Ohio%20Amateur%20Entry%20Information.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/599300?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 829,
+          "name": "Stone Ridge Golf Club",
+          "short_name": "Stone Ridge GC",
+          "city": "Bowling Green",
+          "state": "OH",
+          "latitude": 41.3690629,
+          "longitude": -83.68608019999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2797,
+      "name": "5th Northeast Ohio Women's Amateur Championship",
+      "organization_name": "NOGA",
+      "starts_on": "2026-05-30",
+      "ends_on": "2026-06-01",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-01T11:00:00Z",
+      "registration_ends_at": "2026-05-26T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/0e824fe6-71a0-4fe2-b464-8502a03fc124",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/0e824fe6-71a0-4fe2-b464-8502a03fc124",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5690717",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 820,
+          "name": "Windmill Lakes Golf Club",
+          "short_name": "Windmill Lakes GC",
+          "city": "Ravenna",
+          "state": "OH",
+          "latitude": 41.1736353,
+          "longitude": -81.2222614
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2743,
+      "name": "96th Northeast Ohio Amateur Championship",
+      "organization_name": "NOGA",
+      "starts_on": "2026-05-30",
+      "ends_on": "2026-06-01",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-01T04:01:00Z",
+      "registration_ends_at": "2026-05-26T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/7a5dc59d-0f00-43ea-b3ef-a5ead6e102cc",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/7a5dc59d-0f00-43ea-b3ef-a5ead6e102cc",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5690717",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 820,
+          "name": "Windmill Lakes Golf Club",
+          "short_name": "Windmill Lakes GC",
+          "city": "Ravenna",
+          "state": "OH",
+          "latitude": 41.1736353,
+          "longitude": -81.2222614
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2402,
+      "name": "Ohio Amateur Qualifier",
+      "organization_name": "OGA",
+      "starts_on": "2026-06-01",
+      "ends_on": "2026-06-01",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-18T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5915236",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjQ4NSwicHVyIjoiYmxvYl9pZCJ9fQ==--17d7b3bd94d7ac23b759e0a7d4b0a2733d141200/2026%20Ohio%20Amateur%20Entry%20Information.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/599301?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1212,
+          "name": "Oberlin Golf Club",
+          "short_name": "Oberlin GC",
+          "city": "Oberlin",
+          "state": "OH",
+          "latitude": 41.284318,
+          "longitude": -82.24029999999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2698,
+      "name": "Ohio Amateur Qualifier",
+      "organization_name": "OGA",
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-02",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-18T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5915236",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjQ4NSwicHVyIjoiYmxvYl9pZCJ9fQ==--17d7b3bd94d7ac23b759e0a7d4b0a2733d141200/2026%20Ohio%20Amateur%20Entry%20Information.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/599302?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 803,
+          "name": "Denison Golf Club",
+          "short_name": "Denison GC",
+          "city": "Granville",
+          "state": "OH",
+          "latitude": 40.0714449,
+          "longitude": -82.5078612
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2759,
+      "name": "52nd Metropolitan Senior Women's Amateur Championship",
+      "organization_name": "GCGA",
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-03",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": 50,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-01T16:38:00Z",
+      "registration_ends_at": "2026-05-27T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5722834",
+      "entry_form_url": "https://www.golfgenius.com/pages/5722834",
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1701,
+          "name": "TPC River's Bend",
+          "short_name": "TPC River's Bend",
+          "city": "Maineville",
+          "state": "OH",
+          "latitude": 39.3613625,
+          "longitude": -84.2252359
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2758,
+      "name": "111th Metropolitan Women's Amateur Championship",
+      "organization_name": "GCGA",
+      "starts_on": "2026-06-02",
+      "ends_on": "2026-06-04",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-01T16:36:00Z",
+      "registration_ends_at": "2026-05-27T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5722776",
+      "entry_form_url": "https://www.golfgenius.com/pages/5722776",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5722786",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1701,
+          "name": "TPC River's Bend",
+          "short_name": "TPC River's Bend",
+          "city": "Maineville",
+          "state": "OH",
+          "latitude": 39.3613625,
+          "longitude": -84.2252359
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2830,
+      "name": "Toledo Series Four-Ball #1",
+      "organization_name": "NOGA",
+      "starts_on": "2026-06-04",
+      "ends_on": "2026-06-04",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-01T11:00:00Z",
+      "registration_ends_at": "2026-05-29T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/54999b5e-f1fa-4a2f-985e-ff43b78d04d0",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/54999b5e-f1fa-4a2f-985e-ff43b78d04d0",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5809894",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 793,
+          "name": "Sylvania Country Club",
+          "short_name": "Sylvania CC",
+          "city": "Sylvania",
+          "state": "OH",
+          "latitude": 41.708531,
+          "longitude": -83.682147
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2760,
+      "name": "U.S. Amateur Local Qualifying",
+      "organization_name": "GCGA",
+      "starts_on": "2026-06-08",
+      "ends_on": "2026-06-08",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2026-03-18T13:00:00Z",
+      "registration_ends_at": "2026-05-27T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5722996",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 837,
+          "name": "Coldstream Country Club",
+          "short_name": "Coldstream CC",
+          "city": "Cincinnati",
+          "state": "OH",
+          "latitude": 39.048071,
+          "longitude": -84.346715
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2411,
+      "name": "U.S. Open Final Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2026-06-08",
+      "ends_on": "2026-06-08",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2026-02-18T14:00:00Z",
+      "registration_ends_at": "2026-04-08T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://2026usopenfinalqualifying.golfgenius.com",
+      "cancelled": false,
+      "notice": "Must be exempt through Local Qualifying or qualify at a Local Qualifying",
+      "clubs": [
+        {
+          "id": 761,
+          "name": "Lakes Golf & Country Club, The",
+          "short_name": "Lakes Golf & CC",
+          "city": "Westerville",
+          "state": "OH",
+          "latitude": 40.167767,
+          "longitude": -82.946123
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2837,
+      "name": "Doubles Golf Qualifier #2",
+      "organization_name": "NOGA",
+      "starts_on": "2026-06-10",
+      "ends_on": "2026-06-10",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-05-20T11:00:00Z",
+      "registration_ends_at": "2026-06-04T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/a4b3ae0f-440d-4cfe-ab90-3190e393f15a",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/a4b3ae0f-440d-4cfe-ab90-3190e393f15a",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5858853",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 846,
+          "name": "Trumbull Country Club",
+          "short_name": "Trumbull CC",
+          "city": "Warren",
+          "state": "OH",
+          "latitude": 41.2410489,
+          "longitude": -80.77477999999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2412,
+      "name": "U.S. Senior Women's Open Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2026-06-10",
+      "ends_on": "2026-06-10",
+      "usga": true,
+      "mens": false,
+      "womens": true,
+      "min_age": 50,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 7.4,
+      "registration_starts_at": "2026-02-11T14:00:00Z",
+      "registration_ends_at": "2026-05-27T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://2026usseniorwomensopenfinalqualifyin.golfgenius.com",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 773,
+          "name": "The Club at Tartan Fields",
+          "short_name": "The Club at Tartan Fields",
+          "city": "Dublin",
+          "state": "OH",
+          "latitude": 40.154805,
+          "longitude": -83.16167
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2533,
+      "name": "U.S. Junior Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2026-06-11",
+      "ends_on": "2026-06-11",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": 18,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2026-03-11T13:00:00Z",
+      "registration_ends_at": "2026-05-13T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://2026usjunioramateurqualifying.golfgenius.com",
+      "cancelled": false,
+      "notice": "SCARLET COURSE  Must Register through the USGA website",
+      "clubs": [
+        {
+          "id": 791,
+          "name": "Ohio State University Golf Course",
+          "short_name": "OSU GC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 40.0318781,
+          "longitude": -83.0530679
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2734,
+      "name": "U.S. Amateur Local Qualifying",
+      "organization_name": "NOGA",
+      "starts_on": "2026-06-15",
+      "ends_on": "2026-06-15",
+      "usga": true,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2026-03-18T13:00:00Z",
+      "registration_ends_at": "2026-05-27T15:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": "https://www.golfgenius.com/pages/5636427",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5636427",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 1315,
+          "name": "Shaker Heights Country Club",
+          "short_name": "Shaker Heights CC",
+          "city": "Shaker Heights",
+          "state": "OH",
+          "latitude": 41.4713597,
+          "longitude": -81.5433413
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2467,
+      "name": "Ohio Junior Championship",
+      "organization_name": "OGA",
+      "starts_on": "2026-06-15",
+      "ends_on": "2026-06-17",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": 18,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-06-09T03:59:00Z",
+      "registration_url": "https://2026ohiojuniorchampionship.golfgenius.com/",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjU4NCwicHVyIjoiYmxvYl9pZCJ9fQ==--3acc0497452cfc2781c872830828d3657f723f2b/2026%20Ohio%20Junior%20Entry%20Information.pdf",
+      "pairings_results_url": "https://2026ohiojuniorchampionship.golfgenius.com/",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1316,
+          "name": "Shaker Run Golf Club",
+          "short_name": "Shaker Run GC",
+          "city": "Lebanon",
+          "state": "OH",
+          "latitude": 39.463068,
+          "longitude": -84.288461
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2744,
+      "name": "Scratch Stroke Play #2",
+      "organization_name": "NOGA",
+      "starts_on": "2026-06-18",
+      "ends_on": "2026-06-18",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-05-28T04:01:00Z",
+      "registration_ends_at": "2026-06-12T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/a58e4988-07f2-4c0b-87e2-6f6988bcff8b",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/a58e4988-07f2-4c0b-87e2-6f6988bcff8b",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5809582",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 829,
+          "name": "Stone Ridge Golf Club",
+          "short_name": "Stone Ridge GC",
+          "city": "Bowling Green",
+          "state": "OH",
+          "latitude": 41.3690629,
+          "longitude": -83.68608019999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2831,
+      "name": "Toledo Series Individual Stableford",
+      "organization_name": "NOGA",
+      "starts_on": "2026-06-18",
+      "ends_on": "2026-06-18",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-01T11:00:00Z",
+      "registration_ends_at": "2026-06-12T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/ca2889e1-d48f-498e-b17f-0db8531f8082",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/ca2889e1-d48f-498e-b17f-0db8531f8082",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5809910",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 829,
+          "name": "Stone Ridge Golf Club",
+          "short_name": "Stone Ridge GC",
+          "city": "Bowling Green",
+          "state": "OH",
+          "latitude": 41.3690629,
+          "longitude": -83.68608019999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2413,
+      "name": "U.S. Girls Junior Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2026-06-18",
+      "ends_on": "2026-06-18",
+      "usga": true,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": 18,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-03-11T13:00:00Z",
+      "registration_ends_at": "2026-05-13T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://2026usgirlsjuniorqualifying.golfgenius.com",
+      "cancelled": false,
+      "notice": "Must Register through the USGA website.",
+      "clubs": [
+        {
+          "id": 749,
+          "name": "York Golf Club",
+          "short_name": "York GC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 40.1154008,
+          "longitude": -83.01673629999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2403,
+      "name": "Ohio Senior Amateur Championship",
+      "organization_name": "OGA",
+      "starts_on": "2026-06-22",
+      "ends_on": "2026-06-24",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 55,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 6.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-06-12T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/591837?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI3NiwicHVyIjoiYmxvYl9pZCJ9fQ==--0013985da6f64c7d787ae97d73870c025afbf8e6/2026%20Ohio%20Senior%20Amateur%20Entry%20Information.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/591837?preview=false",
+      "cancelled": false,
+      "notice": "This is now a 54 Hole Championship and will be ranked by WAGR.                                    \nPractice Round will have to be scheduled by the entrant leading up to the Championship",
+      "clubs": [
+        {
+          "id": 1181,
+          "name": "Miami View Golf Club",
+          "short_name": "Miami View GC",
+          "city": "Cleves",
+          "state": "OH",
+          "latitude": 39.2209613,
+          "longitude": -84.7159099
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2761,
+      "name": "117th Tony Blom Metropolitan Amateur Championship",
+      "organization_name": "GCGA",
+      "starts_on": "2026-06-22",
+      "ends_on": "2026-06-27",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-01T16:44:00Z",
+      "registration_ends_at": "2026-06-16T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5723024",
+      "entry_form_url": "https://www.golfgenius.com/pages/5723024",
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 787,
+          "name": "Heritage Club, The",
+          "short_name": "Heritage Club",
+          "city": "Mason",
+          "state": "OH",
+          "latitude": 39.375114,
+          "longitude": -84.34098
+        },
+        {
+          "id": 1051,
+          "name": "The Grizzly Golf & Social Lodge",
+          "short_name": "The Grizzly",
+          "city": "Mason",
+          "state": "OH",
+          "latitude": 39.3509604,
+          "longitude": -84.2777062
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2751,
+      "name": "Par 3 Championship",
+      "organization_name": "NOGA",
+      "starts_on": "2026-06-24",
+      "ends_on": "2026-06-24",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-06-03T11:00:00Z",
+      "registration_ends_at": "2026-06-18T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/26c804f8-34a7-4973-ab49-a4a454663f11",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/26c804f8-34a7-4973-ab49-a4a454663f11",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5825029",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1319,
+          "name": "Shawnee Hills Golf Course",
+          "short_name": "Shawnee Hills GC",
+          "city": "Bedford",
+          "state": "OH",
+          "latitude": 41.3785865,
+          "longitude": -81.5418433
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2776,
+      "name": "Stillmeadow Junior Open",
+      "organization_name": "GCGA",
+      "starts_on": "2026-06-29",
+      "ends_on": "2026-06-30",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 13,
+      "max_age": 18,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-18T17:16:00Z",
+      "registration_ends_at": "2026-06-23T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5741816",
+      "entry_form_url": "https://www.golfgenius.com/pages/5741816",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5741827",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1296,
+          "name": "Stillmeadow Country Club",
+          "short_name": "Stillmeadow CC",
+          "city": "Cincinnati",
+          "state": "OH",
+          "latitude": 39.047601,
+          "longitude": -84.2687629
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2434,
+      "name": "Ohio Amateur Qualifier",
+      "organization_name": "OGA",
+      "starts_on": "2026-07-02",
+      "ends_on": "2026-07-02",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-18T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5915236",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjQ4NSwicHVyIjoiYmxvYl9pZCJ9fQ==--17d7b3bd94d7ac23b759e0a7d4b0a2733d141200/2026%20Ohio%20Amateur%20Entry%20Information.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/599303?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1525,
+          "name": "Losantiville Country Club",
+          "short_name": "Losantiville CC",
+          "city": "Cincinnati",
+          "state": "OH",
+          "latitude": 39.182159,
+          "longitude": -84.434371
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2752,
+      "name": "Net Four Ball Series #2",
+      "organization_name": "NOGA",
+      "starts_on": "2026-07-06",
+      "ends_on": "2026-07-06",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-06-15T11:00:00Z",
+      "registration_ends_at": "2026-06-30T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/7a8c9b01-787d-4ef6-b4d3-fc886c360feb",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/7a8c9b01-787d-4ef6-b4d3-fc886c360feb",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5767253",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1471,
+          "name": "Signature of Solon Country Club",
+          "short_name": "Signature of Solon CC",
+          "city": "Solon",
+          "state": "OH",
+          "latitude": 41.3600734,
+          "longitude": -81.4000241
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2762,
+      "name": "85th Metropolitan Junior Boys & 64th Metropolitan Junior Girls Championship",
+      "organization_name": "GCGA",
+      "starts_on": "2026-07-06",
+      "ends_on": "2026-07-07",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 13,
+      "max_age": 18,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-01T16:45:00Z",
+      "registration_ends_at": "2026-06-29T15:45:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5723164",
+      "entry_form_url": "https://www.golfgenius.com/pages/5723164",
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "Note: Participants under the age of 13 may apply to play, but must produce documentation of exceptional playing ability (i.e. letter from PGA Professional, etc.). Requests should be sent to juniorgolf@gcga.org, and are subject to review.",
+      "clubs": [
+        {
+          "id": 1047,
+          "name": "Glenview Golf Course",
+          "short_name": "Glenview GC",
+          "city": "Cincinnati",
+          "state": "OH",
+          "latitude": 39.2714833,
+          "longitude": -84.4757515
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2418,
+      "name": "Amateur Championship",
+      "organization_name": "CDGA",
+      "starts_on": "2026-07-06",
+      "ends_on": "2026-07-09",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 8.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-06-30T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/591966?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI2MCwicHVyIjoiYmxvYl9pZCJ9fQ==--8881ef26e16eb034033097ea6f104a1a518ed9e3/2026%20CDGA%20Am%20Senior%20Am%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/591966?preview=false",
+      "cancelled": false,
+      "notice": "Must have an active GHIN account at a CDGA affiliated club.  https://www.cdgagolf.org/clubs/affiliated",
+      "clubs": [
+        {
+          "id": 838,
+          "name": "NorthStar Golf Club",
+          "short_name": "Northstar GC",
+          "city": "Sunbury",
+          "state": "OH",
+          "latitude": 40.2766457,
+          "longitude": -82.9012135
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2419,
+      "name": "Senior Amateur Championship",
+      "organization_name": "CDGA",
+      "starts_on": "2026-07-06",
+      "ends_on": "2026-07-09",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 55,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 8.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-06-30T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/591966?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI2MCwicHVyIjoiYmxvYl9pZCJ9fQ==--8881ef26e16eb034033097ea6f104a1a518ed9e3/2026%20CDGA%20Am%20Senior%20Am%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/591966?preview=false",
+      "cancelled": false,
+      "notice": "Must have an active GHIN account at a CDGA affiliated club.  https://www.cdgagolf.org/clubs/affiliated",
+      "clubs": [
+        {
+          "id": 838,
+          "name": "NorthStar Golf Club",
+          "short_name": "Northstar GC",
+          "city": "Sunbury",
+          "state": "OH",
+          "latitude": 40.2766457,
+          "longitude": -82.9012135
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2735,
+      "name": "U.S. Senior Amateur Qualifying",
+      "organization_name": "NOGA",
+      "starts_on": "2026-07-07",
+      "ends_on": "2026-07-07",
+      "usga": true,
+      "mens": true,
+      "womens": false,
+      "min_age": 55,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-04-15T13:00:00Z",
+      "registration_ends_at": "2026-06-17T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5704631",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 1323,
+          "name": "Silver Lake Country Club",
+          "short_name": "Silver Lake CC",
+          "city": "Cuyahoga Falls",
+          "state": "OH",
+          "latitude": 41.168548,
+          "longitude": -81.469589
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2736,
+      "name": "U.S. Women's Amateur Qualifying",
+      "organization_name": "NOGA",
+      "starts_on": "2026-07-09",
+      "ends_on": "2026-07-09",
+      "usga": true,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2026-03-18T13:00:00Z",
+      "registration_ends_at": "2026-06-04T01:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5609366",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 925,
+          "name": "Chagrin Valley Country Club",
+          "short_name": "Chagrin Valley CC",
+          "city": "Chagrin Falls",
+          "state": "OH",
+          "latitude": 41.431624,
+          "longitude": -81.448398
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2763,
+      "name": "78th Metropolitan Senior Men's Championship",
+      "organization_name": "GCGA",
+      "starts_on": "2026-07-09",
+      "ends_on": "2026-07-10",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 50,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-01T16:47:00Z",
+      "registration_ends_at": "2026-07-03T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5724472",
+      "entry_form_url": "https://www.golfgenius.com/pages/5724472",
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 946,
+          "name": "Clovernook Country Club",
+          "short_name": "Clovernook CC",
+          "city": "Cincinnati",
+          "state": "OH",
+          "latitude": 39.214559,
+          "longitude": -84.566738
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2632,
+      "name": "Women's Trifecta",
+      "organization_name": "CDGA",
+      "starts_on": "2026-07-13",
+      "ends_on": "2026-07-13",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-07-07T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/591896?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI2NSwicHVyIjoiYmxvYl9pZCJ9fQ==--379bdd4c8dbd72638dd32d68340c3487bb09e796/2026%20CDGA%20Womens%20Trifecta%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/591896?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 971,
+          "name": "Cumberland Trail Golf Course",
+          "short_name": "Cumberland Trail GC",
+          "city": "Pataskala",
+          "state": "OH",
+          "latitude": 39.9693774,
+          "longitude": -82.695015
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2414,
+      "name": "U.S. Amateur Final Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2026-07-15",
+      "ends_on": "2026-07-15",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2026-03-18T13:00:00Z",
+      "registration_ends_at": "2026-05-27T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://2026usamateurfinalqualifying.golfgenius.com",
+      "cancelled": false,
+      "notice": "(Scarlet Course)  Must be exempt through Local Qualifying or qualify at a Local Qualifying",
+      "clubs": [
+        {
+          "id": 791,
+          "name": "Ohio State University Golf Course",
+          "short_name": "OSU GC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 40.0318781,
+          "longitude": -83.0530679
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2779,
+      "name": "Miami Whitewater Junior Classic",
+      "organization_name": "GCGA",
+      "starts_on": "2026-07-15",
+      "ends_on": "2026-07-16",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 13,
+      "max_age": 18,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-18T17:30:00Z",
+      "registration_ends_at": "2026-07-09T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5741904",
+      "entry_form_url": "https://www.golfgenius.com/pages/5741904",
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1182,
+          "name": "Miami Whitewater Forest Golf Course",
+          "short_name": "Miami Whitewater Forest GC",
+          "city": "Harrison",
+          "state": "OH",
+          "latitude": 39.2570929,
+          "longitude": -84.7354627
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2867,
+      "name": "Pilkington Cup Match 2",
+      "organization_name": "CDGA",
+      "starts_on": "2026-07-16",
+      "ends_on": "2026-07-16",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 12.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-22T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/594131?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI2OCwicHVyIjoiYmxvYl9pZCJ9fQ==--1dfbd896ad8c05dfcc6c70746699fc8e0a7f0631/2026%20CDGA%20Pilkington%20Cup%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/594131?preview=false",
+      "cancelled": false,
+      "notice": "Must have an active GHIN account at the club you are representing. Only CDGA affiliated clubs are permitted to enter. https://www.cdgagolf.org/clubs/affiliated",
+      "clubs": [
+        {
+          "id": 751,
+          "name": "Lancaster Golf Club",
+          "short_name": "Lancaster GC",
+          "city": "Lancaster",
+          "state": "OH",
+          "latitude": 39.6799822,
+          "longitude": -82.6172352
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2835,
+      "name": "Tri-League+ Championship",
+      "organization_name": "NOGA",
+      "starts_on": "2026-07-20",
+      "ends_on": "2026-07-20",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-01T11:00:00Z",
+      "registration_ends_at": "2026-07-14T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/5fac1df8-0766-45fb-8660-0587873f48cc",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/5fac1df8-0766-45fb-8660-0587873f48cc",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5690791",
+      "cancelled": false,
+      "notice": "This event is invite only!",
+      "clubs": [
+        {
+          "id": 1323,
+          "name": "Silver Lake Country Club",
+          "short_name": "Silver Lake CC",
+          "city": "Cuyahoga Falls",
+          "state": "OH",
+          "latitude": 41.168548,
+          "longitude": -81.469589
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2404,
+      "name": "Ohio Amateur Championship",
+      "organization_name": "OGA",
+      "starts_on": "2026-07-20",
+      "ends_on": "2026-07-24",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-18T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5915236",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjQ4NSwicHVyIjoiYmxvYl9pZCJ9fQ==--17d7b3bd94d7ac23b759e0a7d4b0a2733d141200/2026%20Ohio%20Amateur%20Entry%20Information.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5915090",
+      "cancelled": false,
+      "notice": "Exempt Players MUST Register prior to Deadline of May 17, 11:59 p.m.",
+      "clubs": [
+        {
+          "id": 1156,
+          "name": "The Virtues GC",
+          "short_name": "Virtues GC",
+          "city": "Nashport",
+          "state": "OH",
+          "latitude": 40.0890256,
+          "longitude": -82.2345466
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2764,
+      "name": "U.S. Senior Amateur Qualifying",
+      "organization_name": "GCGA",
+      "starts_on": "2026-07-23",
+      "ends_on": "2026-07-23",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": 55,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-04-15T13:00:00Z",
+      "registration_ends_at": "2026-06-17T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 1181,
+          "name": "Miami View Golf Club",
+          "short_name": "Miami View GC",
+          "city": "Cleves",
+          "state": "OH",
+          "latitude": 39.2209613,
+          "longitude": -84.7159099
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2765,
+      "name": "U.S. Women's Mid Amateur Qualifying",
+      "organization_name": "GCGA",
+      "starts_on": "2026-07-23",
+      "ends_on": "2026-07-23",
+      "usga": true,
+      "mens": false,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 9.4,
+      "registration_starts_at": "2026-04-22T13:00:00Z",
+      "registration_ends_at": "2026-06-17T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 1181,
+          "name": "Miami View Golf Club",
+          "short_name": "Miami View GC",
+          "city": "Cleves",
+          "state": "OH",
+          "latitude": 39.2209613,
+          "longitude": -84.7159099
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2602,
+      "name": "Junior Championship",
+      "organization_name": "CDGA",
+      "starts_on": "2026-07-27",
+      "ends_on": "2026-07-28",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": 18,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-07-20T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/590256?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjYxNywicHVyIjoiYmxvYl9pZCJ9fQ==--afa0f091494057a9c0354c19f15bd23cad73a037/2026%20CDGA%20Junior%20Info.pdf",
+      "pairings_results_url": null,
+      "cancelled": true,
+      "notice": "This Championship was cancelled due to number of entries.",
+      "clubs": [
+        {
+          "id": 775,
+          "name": "Delaware Golf Club",
+          "short_name": "Delaware GC",
+          "city": "Delaware",
+          "state": "OH",
+          "latitude": 40.2489287,
+          "longitude": -83.05774339999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2737,
+      "name": "U.S. Women's Mid Amateur Qualifying",
+      "organization_name": "NOGA",
+      "starts_on": "2026-07-29",
+      "ends_on": "2026-07-29",
+      "usga": true,
+      "mens": false,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 9.4,
+      "registration_starts_at": "2026-04-22T13:00:00Z",
+      "registration_ends_at": "2026-06-17T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5687764",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 774,
+          "name": "Portage Country Club",
+          "short_name": "Portage CC",
+          "city": "Akron",
+          "state": "OH",
+          "latitude": 41.1043568,
+          "longitude": -81.54847860000001
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2836,
+      "name": "4th Ohio Adaptive Open Championship",
+      "organization_name": "NOGA",
+      "starts_on": "2026-08-01",
+      "ends_on": "2026-08-02",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-01T11:00:00Z",
+      "registration_ends_at": "2026-07-25T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/860d2363-315f-4d0d-8a00-da9dea99c8c5",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/860d2363-315f-4d0d-8a00-da9dea99c8c5",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5690776",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1310,
+          "name": "Seneca Golf Course",
+          "short_name": "Seneca GC",
+          "city": "Broadview Heights",
+          "state": "OH",
+          "latitude": 41.2986719,
+          "longitude": -81.6765262
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2865,
+      "name": "Scratch Stroke Play #3",
+      "organization_name": "NOGA",
+      "starts_on": "2026-08-03",
+      "ends_on": "2026-08-03",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-07-13T11:00:00Z",
+      "registration_ends_at": "2026-07-28T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/14cd1ea1-d04b-469d-b17c-167e1f853b4e",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/14cd1ea1-d04b-469d-b17c-167e1f853b4e",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5859535",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1176,
+          "name": "Medina Country Club",
+          "short_name": "Medina CC",
+          "city": "Medina",
+          "state": "OH",
+          "latitude": 41.0989644,
+          "longitude": -81.8906155
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2766,
+      "name": "U.S. Mid Amateur Qualifying",
+      "organization_name": "GCGA",
+      "starts_on": "2026-08-03",
+      "ends_on": "2026-08-03",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2026-04-22T13:00:00Z",
+      "registration_ends_at": "2026-07-22T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 816,
+          "name": "Oasis Golf Club",
+          "short_name": "Oasis GC",
+          "city": "Loveland",
+          "state": "OH",
+          "latitude": 39.2394795,
+          "longitude": -84.2476099
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2566,
+      "name": "Tri City",
+      "organization_name": "CDGA",
+      "starts_on": "2026-08-04",
+      "ends_on": "2026-08-04",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": null,
+      "registration_ends_at": null,
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/websites/622049?preview=false",
+      "cancelled": false,
+      "notice": "Players interested in being on the CDGA team should contact CDGA office by email.",
+      "clubs": [
+        {
+          "id": 760,
+          "name": "New Albany Country Club",
+          "short_name": "New Albany CC",
+          "city": "New Albany",
+          "state": "OH",
+          "latitude": 40.0685571,
+          "longitude": -82.82880449999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2738,
+      "name": "U.S. Mid Amateur Qualifying",
+      "organization_name": "NOGA",
+      "starts_on": "2026-08-06",
+      "ends_on": "2026-08-06",
+      "usga": true,
+      "mens": true,
+      "womens": false,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2026-04-22T13:00:00Z",
+      "registration_ends_at": "2026-07-22T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5563112",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 1212,
+          "name": "Oberlin Golf Club",
+          "short_name": "Oberlin GC",
+          "city": "Oberlin",
+          "state": "OH",
+          "latitude": 41.284318,
+          "longitude": -82.24029999999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2832,
+      "name": "Toledo Series Two Person Scramble #1",
+      "organization_name": "NOGA",
+      "starts_on": "2026-08-13",
+      "ends_on": "2026-08-13",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-01T11:00:00Z",
+      "registration_ends_at": "2026-08-07T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/26b73238-7f59-4632-b977-3e7d3ced42d4",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/26b73238-7f59-4632-b977-3e7d3ced42d4",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5809932",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 780,
+          "name": "Belmont Country Club",
+          "short_name": "Belmont CC",
+          "city": "Perrysburg",
+          "state": "OH",
+          "latitude": 41.5814095,
+          "longitude": -83.5772724
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2863,
+      "name": "Doubles Golf Qualifier #3",
+      "organization_name": "NOGA",
+      "starts_on": "2026-08-17",
+      "ends_on": "2026-08-17",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-07-27T11:00:00Z",
+      "registration_ends_at": "2026-08-11T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/57c7e4b1-73f3-4ed4-8f89-4572a7f0d3f8",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/57c7e4b1-73f3-4ed4-8f89-4572a7f0d3f8",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5809611",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 949,
+          "name": "Columbia Hills Country Club",
+          "short_name": "Columbia Hills CC",
+          "city": "Columbia Station",
+          "state": "OH",
+          "latitude": 41.2990983,
+          "longitude": -81.9138992
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2415,
+      "name": "U.S. Mid Amateur Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2026-08-17",
+      "ends_on": "2026-08-17",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2026-04-22T13:00:00Z",
+      "registration_ends_at": "2026-07-22T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://2026usmidamateurqualifying.golfgenius.com",
+      "cancelled": false,
+      "notice": "Must Register through USGA website.",
+      "clubs": [
+        {
+          "id": 1532,
+          "name": "Rattlesnake Ridge Golf Club",
+          "short_name": "Rattlesnake Ridge GC",
+          "city": "Sunbury",
+          "state": "OH",
+          "latitude": 40.22074800000001,
+          "longitude": -82.7944062
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2767,
+      "name": " 26th Metropolitan Mid-Amateur Championship",
+      "organization_name": "GCGA",
+      "starts_on": "2026-08-17",
+      "ends_on": "2026-08-18",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-01T16:53:00Z",
+      "registration_ends_at": "2026-08-11T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5725667",
+      "entry_form_url": "https://www.golfgenius.com/pages/5725667",
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 2055,
+          "name": "Traditions Golf Club",
+          "short_name": "Traditions GC",
+          "city": "Hebron",
+          "state": "KY",
+          "latitude": 39.091841,
+          "longitude": -84.7488987
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2534,
+      "name": "Women's Chapman",
+      "organization_name": "CDGA",
+      "starts_on": "2026-08-18",
+      "ends_on": "2026-08-18",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-08-12T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/592029?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI2NywicHVyIjoiYmxvYl9pZCJ9fQ==--fe90f1f6262b8b1081eb72b0a327a6196390f335/2026%20CDGA%20Womens%20Chapman%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/592029?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 808,
+          "name": "Scioto Reserve Country Club",
+          "short_name": "Scioto Reserve CC",
+          "city": "Powell",
+          "state": "OH",
+          "latitude": 40.2016975,
+          "longitude": -83.1265828
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2753,
+      "name": "Net Four Ball Series #3",
+      "organization_name": "NOGA",
+      "starts_on": "2026-08-24",
+      "ends_on": "2026-08-24",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-08-03T04:01:00Z",
+      "registration_ends_at": "2026-08-18T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/4c63d049-9a2a-4a11-a373-27b7eb7a5bee",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/4c63d049-9a2a-4a11-a373-27b7eb7a5bee",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5767292",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 835,
+          "name": "Catawba Island Club",
+          "short_name": "Catawba Island Club",
+          "city": "Port Clinton",
+          "state": "OH",
+          "latitude": 41.5674692,
+          "longitude": -82.85134289999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2833,
+      "name": "Toledo Series Four-Ball #2",
+      "organization_name": "NOGA",
+      "starts_on": "2026-08-24",
+      "ends_on": "2026-08-24",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-01T11:00:00Z",
+      "registration_ends_at": "2026-08-18T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/f77a549f-1016-4ec6-b294-43addc20bc61",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/f77a549f-1016-4ec6-b294-43addc20bc61",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5809968",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 835,
+          "name": "Catawba Island Club",
+          "short_name": "Catawba Island Club",
+          "city": "Port Clinton",
+          "state": "OH",
+          "latitude": 41.5674692,
+          "longitude": -82.85134289999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2406,
+      "name": "Ohio Mid Amateur Championship",
+      "organization_name": "OGA",
+      "starts_on": "2026-08-24",
+      "ends_on": "2026-08-26",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-08-18T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/591885?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI4MCwicHVyIjoiYmxvYl9pZCJ9fQ==--09565dfa64269d70015a973b88d80a8146c4f608/2026%20Ohio%20Mid%20Amateur%20Entry%20Information.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/591885?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 785,
+          "name": "Shawnee Country Club",
+          "short_name": "Shawnee CC",
+          "city": "Lima",
+          "state": "OH",
+          "latitude": 40.7119069,
+          "longitude": -84.156921
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2739,
+      "name": "U.S. Amateur Four Ball Qualifying",
+      "organization_name": "NOGA",
+      "starts_on": "2026-08-27",
+      "ends_on": "2026-08-27",
+      "usga": true,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2026-04-29T13:00:00Z",
+      "registration_ends_at": "2026-08-12T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5687679",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 868,
+          "name": "Avon Oaks Country Club",
+          "short_name": "Avon Oaks CC",
+          "city": "Avon",
+          "state": "OH",
+          "latitude": 41.4603092,
+          "longitude": -81.9753853
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2962,
+      "name": "Am/Am Handicap",
+      "organization_name": "CDGA",
+      "starts_on": "2026-08-31",
+      "ends_on": "2026-08-31",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-08-21T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/598624?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjM1NCwicHVyIjoiYmxvYl9pZCJ9fQ==--9ec218f0c0d4aa76b795056bef36fa84c65d69b7/2026%20CDGA%20Am%20Am%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/598624?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 770,
+          "name": "Hickory Hills Golf Club",
+          "short_name": "Hickory Hills GC",
+          "city": "Grove City",
+          "state": "OH",
+          "latitude": 39.877958,
+          "longitude": -83.23324699999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2963,
+      "name": "Am/Am Scratch",
+      "organization_name": "CDGA",
+      "starts_on": "2026-08-31",
+      "ends_on": "2026-08-31",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 8.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-08-21T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/598623?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjM1MywicHVyIjoiYmxvYl9pZCJ9fQ==--82b012baf8b5c3267d71f18d852686c108692fb5/2026%20CDGA%20Am%20Am%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5908056",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 770,
+          "name": "Hickory Hills Golf Club",
+          "short_name": "Hickory Hills GC",
+          "city": "Grove City",
+          "state": "OH",
+          "latitude": 39.877958,
+          "longitude": -83.23324699999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2677,
+      "name": "Mid-Amateur & Senior Metropolitan Championship",
+      "organization_name": "MVG",
+      "starts_on": "2026-08-31",
+      "ends_on": "2026-09-01",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-05T05:00:00Z",
+      "registration_ends_at": "2026-08-26T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5762171",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 976,
+          "name": "Dayton Country Club",
+          "short_name": "Dayton CC",
+          "city": "Dayton",
+          "state": "OH",
+          "latitude": 39.722673,
+          "longitude": -84.187502
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 2929,
+      "name": "Scratch Stroke Play #4",
+      "organization_name": "NOGA",
+      "starts_on": "2026-09-01",
+      "ends_on": "2026-09-01",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-08-11T11:00:00Z",
+      "registration_ends_at": "2026-08-26T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/4a414dea-8783-4eae-b59c-b102a8ed68e5",
+      "entry_form_url": "https://www.golfgenius.com/pages/5882520",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5882520",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 806,
+          "name": "Youngstown Country Club",
+          "short_name": "Youngstown CC",
+          "city": "Youngstown",
+          "state": "OH",
+          "latitude": 41.1428289,
+          "longitude": -80.6342829
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2864,
+      "name": "Doubles Golf Championship",
+      "organization_name": "NOGA",
+      "starts_on": "2026-09-02",
+      "ends_on": "2026-09-02",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": null,
+      "registration_ends_at": null,
+      "registration_url": "https://golfhub.golfgenius.com/events/18123eb3-8be7-4417-af0c-b11172ae91f1",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/18123eb3-8be7-4417-af0c-b11172ae91f1",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5859551",
+      "cancelled": false,
+      "notice": "This event is invite only!",
+      "clubs": [
+        {
+          "id": 1349,
+          "name": "StoneWater Golf Club",
+          "short_name": "StoneWater GC",
+          "city": "Highland Heights",
+          "state": "OH",
+          "latitude": 41.5629319,
+          "longitude": -81.4712224
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2535,
+      "name": "Women's Old Pal",
+      "organization_name": "CDGA",
+      "starts_on": "2026-09-03",
+      "ends_on": "2026-09-03",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-08-27T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/592037?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--d41125f74abe2b0cc81e52b57cdb2cb55d741604/2026%20CDGA%20Womens%20Old%20Pal%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/592037?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 749,
+          "name": "York Golf Club",
+          "short_name": "York GC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 40.1154008,
+          "longitude": -83.01673629999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3094,
+      "name": "Doubles Golf Regional Championship",
+      "organization_name": "MVG",
+      "starts_on": "2026-09-08",
+      "ends_on": "2026-09-08",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-05-01T12:00:00Z",
+      "registration_ends_at": "2026-09-03T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/register?league_id=512090",
+      "entry_form_url": "https://www.golfgenius.com/pages/5767212",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5767216",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 2754,
+      "name": "Four-Ball Championship",
+      "organization_name": "NOGA",
+      "starts_on": "2026-09-08",
+      "ends_on": "2026-09-08",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2026-08-18T04:01:00Z",
+      "registration_ends_at": "2026-09-02T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/de026d5f-f635-4240-92a9-419afa811431",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/de026d5f-f635-4240-92a9-419afa811431",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5687679",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 831,
+          "name": "Firestone Country Club",
+          "short_name": "Firestone CC",
+          "city": "Akron",
+          "state": "OH",
+          "latitude": 41.005717,
+          "longitude": -81.50776990000001
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2745,
+      "name": "Scratch Series Tour Championship",
+      "organization_name": "NOGA",
+      "starts_on": "2026-09-13",
+      "ends_on": "2026-09-14",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": null,
+      "registration_ends_at": null,
+      "registration_url": "https://golfhub.golfgenius.com/events/1fef2685-a91e-4443-a87a-eea0c4d604da",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/1fef2685-a91e-4443-a87a-eea0c4d604da",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5767377",
+      "cancelled": false,
+      "notice": "Invitation Only",
+      "clubs": [
+        {
+          "id": 831,
+          "name": "Firestone Country Club",
+          "short_name": "Firestone CC",
+          "city": "Akron",
+          "state": "OH",
+          "latitude": 41.005717,
+          "longitude": -81.50776990000001
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2407,
+      "name": "Ohio Two Man Best Ball Championship",
+      "organization_name": "OGA",
+      "starts_on": "2026-09-14",
+      "ends_on": "2026-09-15",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-09-08T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/591890?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI4MSwicHVyIjoiYmxvYl9pZCJ9fQ==--c5d123ab6ddbaacbd5621e7ade47c7e1afe70bef/2026%20Ohio%20Two%20Man%20Entry%20Information.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/591890?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 821,
+          "name": "Kinsale Golf and Fitness Club",
+          "short_name": "Kinsale Golf & FC",
+          "city": "Powell",
+          "state": "OH",
+          "latitude": 40.1881593,
+          "longitude": -83.0991427
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2834,
+      "name": "Toledo Series Two Person Scramble #2",
+      "organization_name": "NOGA",
+      "starts_on": "2026-09-17",
+      "ends_on": "2026-09-17",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-04-01T11:00:00Z",
+      "registration_ends_at": "2026-09-11T03:59:00Z",
+      "registration_url": "https://golfhub.golfgenius.com/events/5a363e46-7496-4b20-ba14-c2683cd12840",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/5a363e46-7496-4b20-ba14-c2683cd12840",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5809985",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 832,
+          "name": "Maumee Bay State Park Golf Course",
+          "short_name": "Maumee Bay State Park GC",
+          "city": "Oregon",
+          "state": "OH",
+          "latitude": 41.6793427,
+          "longitude": -83.3705583
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2746,
+      "name": "6th Lewis Cup",
+      "organization_name": "NOGA",
+      "starts_on": "2026-09-19",
+      "ends_on": "2026-09-20",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": null,
+      "registration_ends_at": null,
+      "registration_url": "https://golfhub.golfgenius.com/events/2340caf1-7f0b-45b6-b4b8-e3cc6c345702",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/2340caf1-7f0b-45b6-b4b8-e3cc6c345702",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5690802",
+      "cancelled": false,
+      "notice": "Invitation Only",
+      "clubs": [
+        {
+          "id": 1416,
+          "name": "Westfield Country Club",
+          "short_name": "Westfield CC",
+          "city": "Westfield Center",
+          "state": "OH",
+          "latitude": 41.0266031,
+          "longitude": -81.92350990000001
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2740,
+      "name": "U.S. Women's Amateur Four Ball Qualifying",
+      "organization_name": "NOGA",
+      "starts_on": "2026-09-24",
+      "ends_on": "2026-09-24",
+      "usga": true,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 14.4,
+      "registration_starts_at": "2026-04-29T13:00:00Z",
+      "registration_ends_at": "2026-08-12T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": "https://www.golfgenius.com/pages/5705432",
+      "cancelled": false,
+      "notice": "Must Register through USGA website",
+      "clubs": [
+        {
+          "id": 785,
+          "name": "Shawnee Country Club",
+          "short_name": "Shawnee CC",
+          "city": "Lima",
+          "state": "OH",
+          "latitude": 40.7119069,
+          "longitude": -84.156921
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 2747,
+      "name": "104th Interclub Team Championship",
+      "organization_name": "NOGA",
+      "starts_on": "2026-09-28",
+      "ends_on": "2026-09-28",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": null,
+      "registration_ends_at": null,
+      "registration_url": "https://golfhub.golfgenius.com/events/3702319b-620f-488e-872f-dce648a6bab8",
+      "entry_form_url": "https://golfhub.golfgenius.com/events/3702319b-620f-488e-872f-dce648a6bab8",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5690765",
+      "cancelled": false,
+      "notice": "Invitation Only",
+      "clubs": [
+        {
+          "id": 804,
+          "name": "Canterbury Golf Club",
+          "short_name": "Canterbury GC",
+          "city": "Beachwood",
+          "state": "OH",
+          "latitude": 41.471446,
+          "longitude": -81.518654
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2420,
+      "name": "Pilkington Cup Match 3",
+      "organization_name": "CDGA",
+      "starts_on": "2026-09-28",
+      "ends_on": "2026-09-28",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 12.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-22T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/594131?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI3MCwicHVyIjoiYmxvYl9pZCJ9fQ==--f11a63095b8010934fc28cdea25221c7e998ae46/2026%20CDGA%20Pilkington%20Cup%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/594131?preview=false",
+      "cancelled": false,
+      "notice": "Rescheduled Match 3.  No meal provided for September 28, but limited food available.",
+      "clubs": [
+        {
+          "id": 746,
+          "name": "Wedgewood Golf & Country Club",
+          "short_name": "Wedgewood Golf & CC",
+          "city": "Powell",
+          "state": "OH",
+          "latitude": 40.1554086,
+          "longitude": -83.09947780000002
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2699,
+      "name": "Mid Amateur/Senior Amateur Four Ball",
+      "organization_name": "CDGA",
+      "starts_on": "2026-09-29",
+      "ends_on": "2026-09-29",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 8.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-09-23T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/591979?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI2MywicHVyIjoiYmxvYl9pZCJ9fQ==--a05679eba113dd606b7fbd908d69d9176feef279/2026%20CDGA%20Mid%20AmSenior%20Am%204Ball%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/591979?preview=false",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 750,
+          "name": "Worthington Hills Country Club",
+          "short_name": "Worthington Hills CC",
+          "city": "Worthington",
+          "state": "OH",
+          "latitude": 40.123952,
+          "longitude": -83.04611899999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2405,
+      "name": "Ohio Public/Municipal Championship",
+      "organization_name": "OGA",
+      "starts_on": "2026-09-30",
+      "ends_on": "2026-10-01",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 12.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-09-23T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/591841?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjY1MCwicHVyIjoiYmxvYl9pZCJ9fQ==--771bdca1fecb12da91f06527521875a1407bd2ab/2026%20Ohio%20Public%20Municipal%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/591841?preview=false",
+      "cancelled": false,
+      "notice": "This Championship has been rescheduled and is now at Champions GC, Columbus, Ohio.\nEntrant must not have any privileges at a private club and their GHIN account must only be active at a public/municipal facility.  \nMen must have an 8.4 handicap index or less and women must have a 12.4 handicap index or less.  Winner and Runner Up in each division will receive exemption into the National Links Trust.",
+      "clubs": [
+        {
+          "id": 927,
+          "name": "Champions Golf Course",
+          "short_name": "Champions GC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 40.0494206,
+          "longitude": -82.94418399999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 2421,
+      "name": "Tournament of Champions",
+      "organization_name": "CDGA",
+      "starts_on": "2026-10-05",
+      "ends_on": "2026-10-05",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 9.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-09-29T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/591974?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI2MSwicHVyIjoiYmxvYl9pZCJ9fQ==--6b398dddecbb368584b885a4874b2c210b150aca/2026%20CDGA%20Tournament%20of%20Champions%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/591974?preview=false",
+      "cancelled": false,
+      "notice": "Must have an active GHIN account at a CDGA affiliated club.  https://www.cdgagolf.org/clubs/affiliated",
+      "clubs": [
+        {
+          "id": 1584,
+          "name": "Columbus Country Club",
+          "short_name": "Columbus CC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 39.973674,
+          "longitude": -82.867499
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2866,
+      "name": "Pilkington Cup Match 1",
+      "organization_name": "CDGA",
+      "starts_on": "2026-10-07",
+      "ends_on": "2026-10-07",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 12.4,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-05-22T03:59:00Z",
+      "registration_url": "https://2026cdgapilkingtoncupmatches.golfgenius.com",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjI1OSwicHVyIjoiYmxvYl9pZCJ9fQ==--4c0013dab006d7a0ee1f51b17c8ba4aafd6f2aaa/2026%20CDGA%20Pilkington%20Cup%20Info.pdf",
+      "pairings_results_url": "https://2026cdgapilkingtoncupmatches.golfgenius.com",
+      "cancelled": false,
+      "notice": "Match 1has been rescheduled for October 7 at Hickory Hills GC",
+      "clubs": [
+        {
+          "id": 770,
+          "name": "Hickory Hills Golf Club",
+          "short_name": "Hickory Hills GC",
+          "city": "Grove City",
+          "state": "OH",
+          "latitude": 39.877958,
+          "longitude": -83.23324699999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3095,
+      "name": "Doubles Golf Ohio State Championship",
+      "organization_name": "MVG",
+      "starts_on": "2026-10-10",
+      "ends_on": "2026-10-10",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-08-17T12:00:00Z",
+      "registration_ends_at": "2026-10-08T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/register?league_id=550115",
+      "entry_form_url": "https://www.golfgenius.com/pages/6152313",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6152317",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 2768,
+      "name": "56th Metropolitan Handicap Championship",
+      "organization_name": "GCGA",
+      "starts_on": "2026-10-13",
+      "ends_on": "2026-10-13",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-01T16:54:00Z",
+      "registration_ends_at": "2026-10-07T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5725894",
+      "entry_form_url": "https://www.golfgenius.com/pages/5725894",
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 2056,
+          "name": "Triple Crown Country Club",
+          "short_name": "Triple Crown CC",
+          "city": "Union",
+          "state": "KY",
+          "latitude": 38.9271482,
+          "longitude": -84.6527486
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp"
+      ]
+    },
+    {
+      "id": 2930,
+      "name": "NOGA Tournament of Champions",
+      "organization_name": "NOGA",
+      "starts_on": "2026-10-13",
+      "ends_on": "2026-10-13",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": null,
+      "registration_ends_at": null,
+      "registration_url": "https://golfhub.golfgenius.com/events/33efbd42-3610-485f-90cb-0db1c0c2c0d3",
+      "entry_form_url": "https://www.golfgenius.com/pages/5882607",
+      "pairings_results_url": "https://www.golfgenius.com/pages/5882607",
+      "cancelled": false,
+      "notice": "This event is Invitation Only!",
+      "clubs": [
+        {
+          "id": 1309,
+          "name": "Sand Ridge Golf Club",
+          "short_name": "Mayfield Sand Ridge",
+          "city": "Chardon",
+          "state": "OH",
+          "latitude": 41.535511,
+          "longitude": -81.207314
+        }
+      ],
+      "logos": [
+        "/media/orgs/noga.webp"
+      ]
+    },
+    {
+      "id": 2500,
+      "name": "Women's Two Person Net Stableford",
+      "organization_name": "CDGA",
+      "starts_on": "2026-10-15",
+      "ends_on": "2026-10-15",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-03-13T13:00:00Z",
+      "registration_ends_at": "2026-10-09T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/websites/592132?preview=false",
+      "entry_form_url": "https://cdn-core.ohiogolf.org/rails/active_storage/blobs/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MjY4MywicHVyIjoiYmxvYl9pZCJ9fQ==--04ca574103b61e4557d549600147aad8117bf651/2026%20CDGA%20Womens%20Two%20Person%20Net%20Stableford%20Info.pdf",
+      "pairings_results_url": "https://www.golfgenius.com/websites/592132?preview=false",
+      "cancelled": false,
+      "notice": "Rescheduled for October 15, 2026.  Registration will reopen and the deadline date will be October 8 at 11:59 p.m.",
+      "clubs": [
+        {
+          "id": 768,
+          "name": "Heritage Golf Club",
+          "short_name": "Heritage GC",
+          "city": "Hilliard",
+          "state": "OH",
+          "latitude": 40.0229497,
+          "longitude": -83.16589979999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 2676,
+      "name": "DDWGA Classic",
+      "organization_name": "MVG",
+      "starts_on": "2026-10-19",
+      "ends_on": "2026-10-19",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2026-01-05T05:00:00Z",
+      "registration_ends_at": "2026-10-14T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/5762079",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 819,
+          "name": "Miami Valley Golf Club",
+          "short_name": "Miami Valley GC",
+          "city": "Dayton",
+          "state": "OH",
+          "latitude": 39.7945957,
+          "longitude": -84.2392655
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 2769,
+      "name": "U.S. Amateur Four Ball Qualifying",
+      "organization_name": "GCGA",
+      "starts_on": "2026-10-20",
+      "ends_on": "2026-10-20",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2026-04-29T13:00:00Z",
+      "registration_ends_at": "2026-08-12T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1701,
+          "name": "TPC River's Bend",
+          "short_name": "TPC River's Bend",
+          "city": "Maineville",
+          "state": "OH",
+          "latitude": 39.3613625,
+          "longitude": -84.2252359
+        }
+      ],
+      "logos": [
+        "/media/orgs/gcga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3387,
+      "name": "Spring Better Ball",
+      "organization_name": "MVG",
+      "starts_on": "2027-04-26",
+      "ends_on": "2027-04-26",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-01-01T05:00:00Z",
+      "registration_ends_at": "2027-04-21T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/6329347",
+      "entry_form_url": "https://www.golfgenius.com/pages/6329347",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6329363",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 834,
+          "name": "NCR Country Club",
+          "short_name": "NCR CC",
+          "city": "Dayton",
+          "state": "OH",
+          "latitude": 39.682602,
+          "longitude": -84.18807799999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 3530,
+      "name": "Mid Amateur Championship",
+      "organization_name": "CDGA",
+      "starts_on": "2027-04-26",
+      "ends_on": "2027-04-27",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-04-19T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1532,
+          "name": "Rattlesnake Ridge Golf Club",
+          "short_name": "Rattlesnake Ridge GC",
+          "city": "Sunbury",
+          "state": "OH",
+          "latitude": 40.22074800000001,
+          "longitude": -82.7944062
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3531,
+      "name": "Senior Championship",
+      "organization_name": "CDGA",
+      "starts_on": "2027-04-26",
+      "ends_on": "2027-04-27",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 54,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-04-19T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1532,
+          "name": "Rattlesnake Ridge Golf Club",
+          "short_name": "Rattlesnake Ridge GC",
+          "city": "Sunbury",
+          "state": "OH",
+          "latitude": 40.22074800000001,
+          "longitude": -82.7944062
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3532,
+      "name": "Super Senior Championship",
+      "organization_name": "CDGA",
+      "starts_on": "2027-04-26",
+      "ends_on": "2027-04-27",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 61,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-04-19T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1532,
+          "name": "Rattlesnake Ridge Golf Club",
+          "short_name": "Rattlesnake Ridge GC",
+          "city": "Sunbury",
+          "state": "OH",
+          "latitude": 40.22074800000001,
+          "longitude": -82.7944062
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3388,
+      "name": "Masters #1",
+      "organization_name": "MVG",
+      "starts_on": "2027-05-03",
+      "ends_on": "2027-05-03",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 50,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-01-01T05:00:00Z",
+      "registration_ends_at": "2027-04-28T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/6328703",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328703",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328713",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1249,
+          "name": "Piqua Country Club",
+          "short_name": "Piqua CC",
+          "city": "Piqua",
+          "state": "OH",
+          "latitude": 40.180416,
+          "longitude": -84.21998599999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 3465,
+      "name": "U.S. Senior Open Local Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2027-05-03",
+      "ends_on": "2027-05-03",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": 50,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2027-02-23T14:00:00Z",
+      "registration_ends_at": "2027-03-24T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 750,
+          "name": "Worthington Hills Country Club",
+          "short_name": "Worthington Hills CC",
+          "city": "Worthington",
+          "state": "OH",
+          "latitude": 40.123952,
+          "longitude": -83.04611899999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3389,
+      "name": "DDWGA Spring Shamble",
+      "organization_name": "MVG",
+      "starts_on": "2027-05-10",
+      "ends_on": "2027-05-10",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-01-01T05:00:00Z",
+      "registration_ends_at": "2027-05-05T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/6328721",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328721",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328730",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1406,
+          "name": "Walnut Grove Country Club",
+          "short_name": "Walnut Grove CC",
+          "city": "Dayton",
+          "state": "OH",
+          "latitude": 39.737136,
+          "longitude": -84.101778
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 3467,
+      "name": "U.S. Open Local Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2027-05-10",
+      "ends_on": "2027-05-10",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2027-02-24T14:00:00Z",
+      "registration_ends_at": "2027-04-07T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 808,
+          "name": "Scioto Reserve Country Club",
+          "short_name": "Scioto Reserve CC",
+          "city": "Powell",
+          "state": "OH",
+          "latitude": 40.2016975,
+          "longitude": -83.1265828
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3483,
+      "name": "Spring Old Pal Scramble",
+      "organization_name": "CDGA",
+      "starts_on": "2027-05-17",
+      "ends_on": "2027-05-17",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-05-10T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 761,
+          "name": "Lakes Golf & Country Club, The",
+          "short_name": "Lakes Golf & CC",
+          "city": "Westerville",
+          "state": "OH",
+          "latitude": 40.167767,
+          "longitude": -82.946123
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3390,
+      "name": "47th US Senior Open Final Qualifying",
+      "organization_name": "MVG",
+      "starts_on": "2027-05-24",
+      "ends_on": "2027-05-24",
+      "usga": true,
+      "mens": true,
+      "womens": false,
+      "min_age": 50,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2027-02-23T14:00:00Z",
+      "registration_ends_at": "2027-03-24T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328735",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328741",
+      "cancelled": false,
+      "notice": "All players must either be exempt from or have advanced through a US Senior Open Local Qualifier.",
+      "clubs": [
+        {
+          "id": 819,
+          "name": "Miami Valley Golf Club",
+          "short_name": "Miami Valley GC",
+          "city": "Dayton",
+          "state": "OH",
+          "latitude": 39.7945957,
+          "longitude": -84.2392655
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3484,
+      "name": "Pilkington Cup Match 1",
+      "organization_name": "CDGA",
+      "starts_on": "2027-05-25",
+      "ends_on": "2027-05-25",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 12.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-05-18T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 753,
+          "name": "The Golf Club at Little Turtle",
+          "short_name": "GC at Little Turtle",
+          "city": "Westerville",
+          "state": "OH",
+          "latitude": 40.0861469,
+          "longitude": -82.87755299999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3476,
+      "name": "Ohio Amateur Qualifier",
+      "organization_name": "OGA",
+      "starts_on": "2027-06-01",
+      "ends_on": "2027-06-01",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-05-24T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "North Course\n",
+      "clubs": [
+        {
+          "id": 834,
+          "name": "NCR Country Club",
+          "short_name": "NCR CC",
+          "city": "Dayton",
+          "state": "OH",
+          "latitude": 39.682602,
+          "longitude": -84.18807799999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 3688,
+      "name": "Ohio Amateur Qualifier",
+      "organization_name": "OGA",
+      "starts_on": "2027-06-01",
+      "ends_on": "2027-06-01",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-05-24T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1014,
+          "name": "Fairlawn Country Club",
+          "short_name": "Fairlawn CC",
+          "city": "Akron",
+          "state": "OH",
+          "latitude": 41.1242696,
+          "longitude": -81.5906182
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 3391,
+      "name": "127th US Open Final Qualifying",
+      "organization_name": "MVG",
+      "starts_on": "2027-06-07",
+      "ends_on": "2027-06-07",
+      "usga": true,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2027-02-24T14:00:00Z",
+      "registration_ends_at": "2027-04-07T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": "https://www.golfgenius.com/pages/6304291",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6304297",
+      "cancelled": false,
+      "notice": "All players must be exempt from or have qualified through a US Open Local Qualifier.",
+      "clubs": [
+        {
+          "id": 755,
+          "name": "Springfield Country Club",
+          "short_name": "Springfield CC",
+          "city": "Springfield",
+          "state": "OH",
+          "latitude": 39.95525800000001,
+          "longitude": -83.81127099999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3468,
+      "name": "U.S. Open Final Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2027-06-07",
+      "ends_on": "2027-06-07",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2027-02-24T14:00:00Z",
+      "registration_ends_at": "2027-04-07T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "Must Qualify through a Local Qualifying or be exempt through Local",
+      "clubs": [],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3392,
+      "name": "105th Metropolitan Amateur Championship",
+      "organization_name": "MVG",
+      "starts_on": "2027-06-14",
+      "ends_on": "2027-06-17",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-01-01T05:00:00Z",
+      "registration_ends_at": "2027-06-09T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/6328750",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328750",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328763",
+      "cancelled": false,
+      "notice": "Players must be an Ohio resident or attend an educational institution in Ohio.",
+      "clubs": [
+        {
+          "id": 1249,
+          "name": "Piqua Country Club",
+          "short_name": "Piqua CC",
+          "city": "Piqua",
+          "state": "OH",
+          "latitude": 40.180416,
+          "longitude": -84.21998599999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 3393,
+      "name": "Masters #2",
+      "organization_name": "MVG",
+      "starts_on": "2027-06-21",
+      "ends_on": "2027-06-21",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 50,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-01-01T05:00:00Z",
+      "registration_ends_at": "2027-06-16T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/6328770",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328770",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328780",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1355,
+          "name": "Sugar Valley Golf Club",
+          "short_name": "Sugar Valley GC",
+          "city": "Bellbrook",
+          "state": "OH",
+          "latitude": 39.6542957,
+          "longitude": -84.03516839999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 3477,
+      "name": "Ohio Amateur Qualifier",
+      "organization_name": "OGA",
+      "starts_on": "2027-06-23",
+      "ends_on": "2027-06-23",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-05-24T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1525,
+          "name": "Losantiville Country Club",
+          "short_name": "Losantiville CC",
+          "city": "Cincinnati",
+          "state": "OH",
+          "latitude": 39.182159,
+          "longitude": -84.434371
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 3479,
+      "name": "Ohio Amateur Qualifier",
+      "organization_name": "OGA",
+      "starts_on": "2027-06-24",
+      "ends_on": "2027-06-24",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-05-24T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 749,
+          "name": "York Golf Club",
+          "short_name": "York GC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 40.1154008,
+          "longitude": -83.01673629999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 3485,
+      "name": "Pilkington Cup Match 2",
+      "organization_name": "CDGA",
+      "starts_on": "2027-06-24",
+      "ends_on": "2027-06-24",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 12.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-05-18T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 822,
+          "name": "Pinnacle Golf Club",
+          "short_name": "Pinnacle GC",
+          "city": "Grove City",
+          "state": "OH",
+          "latitude": 39.8634316,
+          "longitude": -83.0433204
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3394,
+      "name": "127th US Amateur Local Qualifying",
+      "organization_name": "MVG",
+      "starts_on": "2027-06-28",
+      "ends_on": "2027-06-28",
+      "usga": true,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2027-03-17T13:00:00Z",
+      "registration_ends_at": "2027-05-19T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328806",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328812",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 767,
+          "name": "Moraine Country Club, The",
+          "short_name": "Moraine CC",
+          "city": "Kettering",
+          "state": "OH",
+          "latitude": 39.6899557,
+          "longitude": -84.1959229
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3886,
+      "name": "Ohio Senior Amateur Championship",
+      "organization_name": "OGA",
+      "starts_on": "2027-06-28",
+      "ends_on": "2027-06-30",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 55,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 6.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-06-21T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 755,
+          "name": "Springfield Country Club",
+          "short_name": "Springfield CC",
+          "city": "Springfield",
+          "state": "OH",
+          "latitude": 39.95525800000001,
+          "longitude": -83.81127099999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 3471,
+      "name": "U.S. Senior Women's Open Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2027-07-07",
+      "ends_on": "2027-07-07",
+      "usga": true,
+      "mens": false,
+      "womens": true,
+      "min_age": 50,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 7.4,
+      "registration_starts_at": "2027-02-17T14:00:00Z",
+      "registration_ends_at": "2027-05-26T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 745,
+          "name": "Country Club at Muirfield Village",
+          "short_name": "CC at Muirfield",
+          "city": "Dublin",
+          "state": "OH",
+          "latitude": 40.1414428,
+          "longitude": -83.1554294
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3395,
+      "name": "127th US Women's Amateur Qualifying",
+      "organization_name": "MVG",
+      "starts_on": "2027-07-08",
+      "ends_on": "2027-07-08",
+      "usga": true,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2027-03-17T13:00:00Z",
+      "registration_ends_at": "2027-06-02T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328837",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328845",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 1406,
+          "name": "Walnut Grove Country Club",
+          "short_name": "Walnut Grove CC",
+          "city": "Dayton",
+          "state": "OH",
+          "latitude": 39.737136,
+          "longitude": -84.101778
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3396,
+      "name": "DDWGA Twin Best Ball",
+      "organization_name": "MVG",
+      "starts_on": "2027-07-12",
+      "ends_on": "2027-07-12",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-01-04T05:00:00Z",
+      "registration_ends_at": "2027-07-07T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/6328819",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328819",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328830",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 960,
+          "name": "Country Club Of The North",
+          "short_name": "CC of the North",
+          "city": "Xenia",
+          "state": "OH",
+          "latitude": 39.692654,
+          "longitude": -84.020708
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 3475,
+      "name": "Ohio Amateur Championship",
+      "organization_name": "OGA",
+      "starts_on": "2027-07-13",
+      "ends_on": "2027-07-16",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-05-24T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "Exempt Players MUST Register prior to Deadline of May 23, 11:59 p.m.",
+      "clubs": [
+        {
+          "id": 837,
+          "name": "Coldstream Country Club",
+          "short_name": "Coldstream CC",
+          "city": "Cincinnati",
+          "state": "OH",
+          "latitude": 39.048071,
+          "longitude": -84.346715
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 3472,
+      "name": "U.S. Amateur Final Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2027-07-21",
+      "ends_on": "2027-07-21",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 0.4,
+      "registration_starts_at": "2027-03-17T13:00:00Z",
+      "registration_ends_at": "2027-05-19T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "Must qualify through a US Amateur Local or be exempt through Local.",
+      "clubs": [
+        {
+          "id": 791,
+          "name": "Ohio State University Golf Course",
+          "short_name": "OSU GC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 40.0318781,
+          "longitude": -83.0530679
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3397,
+      "name": "Masters #3",
+      "organization_name": "MVG",
+      "starts_on": "2027-08-09",
+      "ends_on": "2027-08-09",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 50,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-01-04T05:00:00Z",
+      "registration_ends_at": "2027-08-04T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/6328874",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328874",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328884",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 778,
+          "name": "Sycamore Creek Country Club",
+          "short_name": "Sycamore Creek CC",
+          "city": "Springboro",
+          "state": "OH",
+          "latitude": 39.56492799999999,
+          "longitude": -84.2176829
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 3486,
+      "name": "Pilkington Cup Match 3",
+      "organization_name": "CDGA",
+      "starts_on": "2027-08-12",
+      "ends_on": "2027-08-12",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 12.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-05-18T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 749,
+          "name": "York Golf Club",
+          "short_name": "York GC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 40.1154008,
+          "longitude": -83.01673629999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3398,
+      "name": "DDWGA Classic",
+      "organization_name": "MVG",
+      "starts_on": "2027-08-16",
+      "ends_on": "2027-08-16",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-01-04T05:00:00Z",
+      "registration_ends_at": "2027-08-04T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/6328901",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328901",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328913",
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 824,
+          "name": "Wildwood Golf Club",
+          "short_name": "Wildwood GC",
+          "city": "Middletown",
+          "state": "OH",
+          "latitude": 39.518657,
+          "longitude": -84.37220099999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 3488,
+      "name": "Women's Chapman",
+      "organization_name": "CDGA",
+      "starts_on": "2027-08-16",
+      "ends_on": "2027-08-16",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-08-09T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 746,
+          "name": "Wedgewood Golf & Country Club",
+          "short_name": "Wedgewood Golf & CC",
+          "city": "Powell",
+          "state": "OH",
+          "latitude": 40.1554086,
+          "longitude": -83.09947780000002
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3473,
+      "name": "U.S. Mid Amateur Qualifying",
+      "organization_name": "OGA",
+      "starts_on": "2027-08-18",
+      "ends_on": "2027-08-18",
+      "usga": true,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 2.4,
+      "registration_starts_at": "2027-04-21T13:00:00Z",
+      "registration_ends_at": "2027-06-23T21:00:00Z",
+      "registration_url": "https://champ-admin.usga.org/player#/apply",
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 822,
+          "name": "Pinnacle Golf Club",
+          "short_name": "Pinnacle GC",
+          "city": "Grove City",
+          "state": "OH",
+          "latitude": 39.8634316,
+          "longitude": -83.0433204
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp",
+        "/media/orgs/usga-in-association-with.webp"
+      ]
+    },
+    {
+      "id": 3481,
+      "name": "Ohio Mid Amateur Championship",
+      "organization_name": "OGA",
+      "starts_on": "2027-08-23",
+      "ends_on": "2027-08-25",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 5.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-08-16T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 976,
+          "name": "Dayton Country Club",
+          "short_name": "Dayton CC",
+          "city": "Dayton",
+          "state": "OH",
+          "latitude": 39.722673,
+          "longitude": -84.187502
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 3399,
+      "name": "Senior Metropolitan & Mid-Amateur Championship",
+      "organization_name": "MVG",
+      "starts_on": "2027-08-30",
+      "ends_on": "2027-08-31",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-01-04T05:00:00Z",
+      "registration_ends_at": "2027-08-25T03:59:00Z",
+      "registration_url": "https://www.golfgenius.com/pages/6328940",
+      "entry_form_url": "https://www.golfgenius.com/pages/6328940",
+      "pairings_results_url": "https://www.golfgenius.com/pages/6328951",
+      "cancelled": false,
+      "notice": "Players must be an Ohio resident.",
+      "clubs": [
+        {
+          "id": 1355,
+          "name": "Sugar Valley Golf Club",
+          "short_name": "Sugar Valley GC",
+          "city": "Bellbrook",
+          "state": "OH",
+          "latitude": 39.6542957,
+          "longitude": -84.03516839999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/mvg.webp"
+      ]
+    },
+    {
+      "id": 3489,
+      "name": "Women's Two Person Net Stableford",
+      "organization_name": "CDGA",
+      "starts_on": "2027-08-31",
+      "ends_on": "2027-08-31",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-08-20T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "The two Nines used for this will not be determined until closer to the event.",
+      "clubs": [
+        {
+          "id": 742,
+          "name": "Medallion Club",
+          "short_name": "Medallion Club",
+          "city": "Westerville",
+          "state": "OH",
+          "latitude": 40.16646,
+          "longitude": -82.891083
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3490,
+      "name": "Mid Amateur/Senior Amateur Four Ball",
+      "organization_name": "CDGA",
+      "starts_on": "2027-09-01",
+      "ends_on": "2027-09-01",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 8.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-08-26T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "Scarlet Course",
+      "clubs": [
+        {
+          "id": 791,
+          "name": "Ohio State University Golf Course",
+          "short_name": "OSU GC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 40.0318781,
+          "longitude": -83.0530679
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3482,
+      "name": "Ohio Two Man Best Ball",
+      "organization_name": "OGA",
+      "starts_on": "2027-09-13",
+      "ends_on": "2027-09-14",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": 19,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-09-06T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 821,
+          "name": "Kinsale Golf and Fitness Club",
+          "short_name": "Kinsale Golf & FC",
+          "city": "Powell",
+          "state": "OH",
+          "latitude": 40.1881593,
+          "longitude": -83.0991427
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 3856,
+      "name": "Ohio Public/Municipal Championship",
+      "organization_name": "OGA",
+      "starts_on": "2027-09-21",
+      "ends_on": "2027-09-22",
+      "usga": false,
+      "mens": true,
+      "womens": true,
+      "min_age": 25,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 12.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-09-15T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "Max Handicap --Male 8.4\nMax Handicap--Female 12.4",
+      "clubs": [
+        {
+          "id": 1267,
+          "name": "Raymond Memorial Golf Club",
+          "short_name": "Raymond Memorial GC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 39.99058429999999,
+          "longitude": -83.1005765
+        }
+      ],
+      "logos": [
+        "/media/orgs/oga.webp"
+      ]
+    },
+    {
+      "id": 3491,
+      "name": "Women's Old Pal",
+      "organization_name": "CDGA",
+      "starts_on": "2027-09-28",
+      "ends_on": "2027-09-28",
+      "usga": false,
+      "mens": false,
+      "womens": true,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": null,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-09-21T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": null,
+      "clubs": [
+        {
+          "id": 750,
+          "name": "Worthington Hills Country Club",
+          "short_name": "Worthington Hills CC",
+          "city": "Worthington",
+          "state": "OH",
+          "latitude": 40.123952,
+          "longitude": -83.04611899999999
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    },
+    {
+      "id": 3492,
+      "name": "Tournament of Champions (Overall and Senior Divisions only)",
+      "organization_name": "CDGA",
+      "starts_on": "2027-10-04",
+      "ends_on": "2027-10-04",
+      "usga": false,
+      "mens": true,
+      "womens": false,
+      "min_age": null,
+      "max_age": null,
+      "min_handicap": null,
+      "max_handicap": 9.4,
+      "registration_starts_at": "2027-03-15T13:00:00Z",
+      "registration_ends_at": "2027-09-27T03:59:00Z",
+      "registration_url": null,
+      "entry_form_url": null,
+      "pairings_results_url": null,
+      "cancelled": false,
+      "notice": "Super Senior Division will be scheduled at another club on a TBA date.",
+      "clubs": [
+        {
+          "id": 1584,
+          "name": "Columbus Country Club",
+          "short_name": "Columbus CC",
+          "city": "Columbus",
+          "state": "OH",
+          "latitude": 39.973674,
+          "longitude": -82.867499
+        }
+      ],
+      "logos": [
+        "/media/orgs/cdga.webp"
+      ]
+    }
+  ],
+  "meta": {
+    "total_count": 141,
+    "years": [
+      2027,
+      2026
+    ],
+    "organizations": [
+      {
+        "short_name": "OGA",
+        "name": "Ohio Golf Association",
+        "logo_url": "/media/orgs/oga.webp"
+      },
+      {
+        "short_name": "CDGA",
+        "name": "Columbus District Golf Association",
+        "logo_url": "/media/orgs/cdga.webp"
+      },
+      {
+        "short_name": "NOGA",
+        "name": "Northern Ohio Golf Association",
+        "logo_url": "/media/orgs/noga.webp"
+      },
+      {
+        "short_name": "GCGA",
+        "name": "Greater Cincinnati Golf Association",
+        "logo_url": "/media/orgs/gcga.webp"
+      },
+      {
+        "short_name": "MVG",
+        "name": "Miami Valley Golf",
+        "logo_url": "/media/orgs/mvg.webp"
+      }
+    ]
+  }
+}
