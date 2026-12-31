@@ -33,6 +33,7 @@ Pair it with `<club-search-results>` to show matching clubs when a region is cli
 | `selection-mode` | `region` | `"region"` selects all counties in a region on click. `"county"` selects a single county. |
 | `default-region` | — | Region ID to auto-select on load. Available: `noga`, `oga`, `gcga`, `mvg` |
 | `county` | — | County to select, as a click would (fires the same events). Set or change it to sync the map with a county picker on the page, e.g. `county="Licking"`. Unknown names are ignored. |
+| `hide-legend` | — | Leave out the region legend under the map, for pages that show their own. |
 | `noga-url` | USGA Get a Handicap | Override the link for the NOGA region |
 | `oga-url` | GHIN Join | Override the link for the OGA region |
 | `gcga-url` | GCGA Start/Select | Override the link for the GCGA region |

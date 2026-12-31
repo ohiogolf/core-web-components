@@ -158,6 +158,12 @@ describe("OhioCountyMap", () => {
       expect(items.length).toBe(4);
     });
 
+    it("is left out with hide-legend", async () => {
+      const el = await mountMap({ "hide-legend": "" });
+      expect(el.shadowRoot!.querySelectorAll("path[data-county]").length).toBe(88);
+      expect(el.shadowRoot!.querySelector(".legend")).toBeNull();
+    });
+
     it("includes region names", async () => {
       const el = await mountMap();
       const legend = el.shadowRoot!.querySelector(".legend")!;

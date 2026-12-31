@@ -156,7 +156,8 @@ export class OhioCountyMap extends HTMLElement {
 
     root.appendChild(svg);
     root.appendChild(tooltip);
-    root.appendChild(this.buildLegend());
+    // Pages that explain the regions themselves can drop the built-in legend.
+    if (!this.hasAttribute("hide-legend")) root.appendChild(this.buildLegend());
   }
 
   // Selects a county as a click would, without the click's tooltip, which
