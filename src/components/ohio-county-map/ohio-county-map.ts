@@ -18,8 +18,20 @@ export class OhioCountyMap extends HTMLElement {
     this.attachShadow({ mode: "open" });
   }
 
+  static get observedAttributes() {
+    return ["county"];
+  }
+
   connectedCallback() {
     this.load();
+  }
+
+  // A page can pick the county for the golfer, e.g. from its own county list.
+  // Before the map loads, load() applies it instead.
+  attributeChangedCallback(name: string, _old: string | null, value: string | null) {
+    if (name === "county" && value && this.getAttribute("data-state") === "ready") {
+      this.selectCounty(value);
+    }
   }
 
   private get baseUrl(): string {
@@ -48,6 +60,11 @@ export class OhioCountyMap extends HTMLElement {
       const defaultRegion = this.getAttribute("default-region");
       if (defaultRegion) {
         this.selectRegion(defaultRegion);
+      }
+
+      const county = this.getAttribute("county");
+      if (county) {
+        this.selectCounty(county);
       }
     } catch {
       this.setState("error");
@@ -139,7 +156,16 @@ export class OhioCountyMap extends HTMLElement {
 
     root.appendChild(svg);
     root.appendChild(tooltip);
-    root.appendChild(this.buildLegend());
+    // Pages that explain the regions themselves can drop the built-in legend.
+    if (!this.hasAttribute("hide-legend")) root.appendChild(this.buildLegend());
+  }
+
+  // Selects a county as a click would, without the click's tooltip, which
+  // would otherwise stay pinned to the last county clicked.
+  private selectCounty(county: string) {
+    if (!(county in OHIO_COUNTIES)) return;
+    this.shadowRoot!.querySelector(".tooltip")?.classList.remove("visible");
+    this.handleSelect(county);
   }
 
   private handleSelect(county: string) {
