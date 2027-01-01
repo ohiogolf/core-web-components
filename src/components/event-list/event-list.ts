@@ -52,7 +52,10 @@ export class EventList extends HTMLElement {
 
   private eventLinks: Record<number, string> = {};
 
-  /** Event pages on the host site, by Core event ID. Names link there. */
+  /**
+   * Event pages on the host site, by Core event ID. Names link there, and so
+   * does a finished event's Results button (to the page's `#results`).
+   */
   get links() {
     return this.eventLinks;
   }
@@ -451,7 +454,11 @@ export class EventList extends HTMLElement {
       main = `<a class="btn secondary" href="${escape(soon.href)}">${soon.label}</a>`;
     } else if ((s.kind === "open" || s.kind === "results" || s.kind === "playing") && s.href) {
       const kind = s.kind === "open" ? "btn" : "btn secondary";
-      main = `<a class="${kind}" href="${escape(s.href)}">${escape(s.label)}</a>${detail}`;
+      // A finished event's results open on the host's event page when it has
+      // one; that page links on to Golf Genius or shows the scanned sheet.
+      const page = s.kind === "results" ? safeUrl(this.links[event.id]) : undefined;
+      const href = page ? `${page}#results` : s.href;
+      main = `<a class="${kind}" href="${escape(href)}">${escape(s.label)}</a>${detail}`;
     } else if (s.kind !== "none") {
       const label = s.kind === "open" ? "Entries open" : s.label;
       main = `<span class="btn off">${escape(label)}</span>${detail}`;
