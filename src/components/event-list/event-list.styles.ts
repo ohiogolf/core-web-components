@@ -119,13 +119,13 @@ export const styles = `
     align-items: center;
     justify-content: center;
     min-width: 112px;
-    min-height: 40px;
-    padding: 0 18px;
+    min-height: 44px;
+    padding: 8px 20px;
     border: 0;
-    border-radius: 10px;
+    border-radius: var(--_radius);
     background: var(--_accent);
     color: #fff;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 700;
     white-space: nowrap;
     cursor: pointer;
@@ -145,8 +145,23 @@ export const styles = `
   }
   /* Each event is a card; its footer says where it stands, tinted by state,
      with the one button that acts on it. */
-  .rows { display: grid; gap: 14px; }
-  .row { overflow: hidden; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px var(--_line); }
+  /* Two across once there's room, so a card's button stays near its
+     details instead of at the far edge of a wide list. */
+  .body { container-type: inline-size; }
+  .rows { display: grid; gap: 16px; }
+  @container (min-width: 860px) {
+    .rows { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  .row {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 0 0 1px var(--_line);
+  }
+  /* Side by side, footers line up even when one card runs longer. */
+  .row .top { flex: 1; }
   .top {
     display: grid;
     grid-template-columns: 56px 1fr;
@@ -159,9 +174,12 @@ export const styles = `
     --_mark: #9aa1a7;
     display: flex;
     align-items: center;
+    flex-wrap: wrap;
     justify-content: space-between;
-    gap: 12px;
-    min-height: 56px;
+    gap: 8px 12px;
+    /* A footer with its 44px button; ones without match, so side-by-side
+       footers start at the same height. */
+    min-height: 61px;
     padding: 8px 12px 8px 20px;
     border-top: 1px solid var(--_line);
     background: var(--_tint);
@@ -217,6 +235,7 @@ export const styles = `
   .notice span { white-space: pre-line; }
   .notice .icon { width: 14px; height: 14px; margin-top: 2px; color: #a8661a; }
   @media (max-width: 700px) {
+    .rows { gap: 20px; }
     .top { grid-template-columns: 48px 1fr; gap: 14px; padding: 16px; }
     .foot { padding: 8px 8px 8px 16px; }
     .fields { grid-template-columns: 1fr 1fr; }
