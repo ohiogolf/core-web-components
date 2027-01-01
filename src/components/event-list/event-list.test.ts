@@ -175,10 +175,15 @@ describe("event-list card footer", () => {
       ["is-open", "Registration open Closes May 23", "Register → /events/2027/b"],
     ]);
     el.setAttribute("now", "2027-06-01T12:00:00Z");
-    expect(footers(el)[0]).toEqual(["is-live", "In progress", "View (outline) → /events/2027/a"]);
+    expect(footers(el)[0]).toEqual([
+      "is-live",
+      "In progress",
+      "View (outline) → /events/2027/a",
+      "Pairings & results → https://www.golfgenius.com/pages/1",
+    ]);
   });
 
-  it("keeps a page's card to one button; without a page, the entry form and pairings stay reachable", async () => {
+  it("keeps pairings one click away with or without a page, and the entry form without one", async () => {
     const extra = { entry_form_url: "https://files.example/entry.pdf" };
     vi.mocked(searchEvents).mockResolvedValue({
       ...season("2027", 0),
@@ -194,7 +199,12 @@ describe("event-list card footer", () => {
     // Entries closed, the week before play: pairings are up.
     el.setAttribute("now", "2027-05-28T12:00:00Z");
     expect(footers(el)).toEqual([
-      ["is-closed", "Entries closed Pairings posted", "View (outline) → /events/2027/a"],
+      [
+        "is-closed",
+        "Entries closed Pairings posted",
+        "View (outline) → /events/2027/a",
+        "Pairings → https://www.golfgenius.com/pages/1",
+      ],
       [
         "is-closed",
         "Entries closed Pairings posted",

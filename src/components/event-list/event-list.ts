@@ -507,11 +507,14 @@ export class EventList extends HTMLElement {
     else if (s.kind === "open" && s.href) button = { label: "Register", href: s.href, primary: true };
     else if ((s.kind === "playing" || s.kind === "results") && s.href) button = { label: s.label, href: s.href };
     else if (s.kind === "closed" && soon) button = soon;
-    // The event's own page carries its entry form and pairings; without one
-    // they stay as small links in the footer.
+    // Pairings and live scoring stay one click away, as on Core's list and
+    // the Rails event page, even when the button opens our page. The entry
+    // form lives on our page; without one it stays a small link here.
     const links: string[] = [];
     const entry = safeUrl(event.entry_form_url);
-    if (!page && soon && s.kind !== "closed") links.push(`<a href="${escape(soon.href)}">${soon.label}</a>`);
+    const golfGenius =
+      soon && (page || s.kind !== "closed") ? soon : page && s.kind === "playing" && s.href ? s : undefined;
+    if (golfGenius) links.push(`<a href="${escape(golfGenius.href!)}">${golfGenius.label}</a>`);
     if (!page && entry) links.push(`<a href="${escape(entry)}">Entry information</a>`);
     const mark = tone === "done" ? icon("flag") : `<span class="dot"></span>`;
     return `<div class="foot is-${tone}">
