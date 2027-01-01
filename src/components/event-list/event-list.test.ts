@@ -153,3 +153,33 @@ describe("event-list results button", () => {
     ]);
   });
 });
+
+describe("event-list register button", () => {
+  it("opens the host's event page while entries are open, and the entry form otherwise", async () => {
+    const open = (id: number) => ({
+      ...event(id, "2027-06-01"),
+      registration_starts_at: "2027-03-15T13:00:00Z",
+      registration_ends_at: "2027-05-24T03:59:00Z",
+      registration_url: `https://register.example/${id}`,
+    });
+    const playing = {
+      ...event(3, "2027-04-01"),
+      ends_on: "2027-04-03",
+      pairings_results_url: "https://www.golfgenius.com/pages/3",
+    };
+    vi.mocked(searchEvents).mockResolvedValue({
+      ...season("2027", 0),
+      events: [playing, open(1), open(2)],
+    });
+    const el = await mount();
+    el.setAttribute("now", "2027-04-02T12:00:00Z");
+    el.links = { 1: "/events/2027/ohio-amateur-qualifier", 3: "/events/2027/live-event" };
+    const buttons = [...root(el).querySelectorAll<HTMLAnchorElement>(".act a.btn")];
+    expect(buttons.map((b) => [b.textContent, b.getAttribute("href")])).toEqual([
+      // A page doesn't take over pairings and live scoring.
+      ["Pairings & results", "https://www.golfgenius.com/pages/3"],
+      ["Register", "/events/2027/ohio-amateur-qualifier"],
+      ["Register", "https://register.example/2"],
+    ]);
+  });
+});
