@@ -132,3 +132,24 @@ describe("event-list season loading", () => {
     expect(root(el).querySelector<HTMLInputElement>('[name="search"]')!.value).toBe("");
   });
 });
+
+describe("event-list results button", () => {
+  it("opens the host's event page when it has one, and Core's link otherwise", async () => {
+    const finished = (id: number) => ({
+      ...event(id, "2027-06-01"),
+      pairings_results_url: `https://www.golfgenius.com/pages/${id}`,
+    });
+    vi.mocked(searchEvents).mockResolvedValue({
+      ...season("2027", 0),
+      events: [finished(1), finished(2)],
+    });
+    const el = await mount();
+    el.setAttribute("now", "2027-07-01T12:00:00Z");
+    el.links = { 1: "/events/2027/ohio-amateur-championship" };
+    const buttons = [...root(el).querySelectorAll<HTMLAnchorElement>(".act a.btn")];
+    expect(buttons.map((b) => [b.textContent, b.getAttribute("href")])).toEqual([
+      ["Results", "/events/2027/ohio-amateur-championship#results"],
+      ["Results", "https://www.golfgenius.com/pages/2"],
+    ]);
+  });
+});
