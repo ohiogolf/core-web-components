@@ -212,7 +212,20 @@ export const styles = `
   .st b { font-weight: 600; }
   .st small { margin-left: 4px; color: var(--_text); font-size: 13px; }
   .st .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--_mark); }
-  .st .icon { margin: 0; color: var(--_mark); }
+  /* A flag on its own reads like an "F", so finished events get it in a
+     small filled circle. */
+  .st .badge-icon {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--_mark);
+  }
+  /* The flag's box is centered, but its pennant pulls the eye up and left;
+     this nudge centers it by eye. */
+  .st .badge-icon .icon { width: 12px; height: 12px; margin: 0; color: white; transform: translate(0.5px, 0.5px); }
   .links { display: flex; flex-wrap: wrap; gap: 2px 14px; padding-left: 16px; font-size: 13px; font-weight: 600; }
   .date {
     display: flex;

@@ -520,7 +520,7 @@ export class EventList extends HTMLElement {
       soon && (page || s.kind !== "closed") ? soon : page && s.kind === "playing" && s.href ? s : undefined;
     if (golfGenius) links.push(`<a href="${escape(golfGenius.href!)}">${golfGenius.label}</a>`);
     if (!page && entry) links.push(`<a href="${escape(entry)}">Entry information</a>`);
-    const mark = tone === "done" ? icon("flag") : `<span class="dot"></span>`;
+    const mark = tone === "done" ? `<span class="badge-icon">${icon("flag")}</span>` : `<span class="dot"></span>`;
     return `<div class="foot is-${tone}">
           <div class="st">
             <p>${mark}<span><b>${escape(text)}</b>${note ? ` <small>${escape(note)}</small>` : ""}</span></p>
