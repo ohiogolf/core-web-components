@@ -479,7 +479,9 @@ export class EventList extends HTMLElement {
         case "opens":
           return ["soon", `Registration ${s.label.replace(/^Opens/, "opens")}`, s.detail.replace(/^at /, "")];
         case "open":
-          return ["open", "Registration open", s.detail];
+          // Core's dates say open, but without its link nobody can enter
+          // yet; the event page says the same.
+          return s.href ? ["open", "Registration open", s.detail] : ["soon", "Registration opens soon"];
         case "closed":
           return ["closed", "Entries closed", soon ? "Pairings posted" : undefined];
         case "playing":
@@ -495,7 +497,8 @@ export class EventList extends HTMLElement {
       }
     })();
     let button: { label: string; href: string; primary?: boolean } | undefined;
-    if (page) button = { label: s.kind === "open" ? "Register" : "View", href: page, primary: s.kind === "open" };
+    const canEnter = s.kind === "open" && Boolean(s.href);
+    if (page) button = { label: canEnter ? "Register" : "View", href: page, primary: canEnter };
     else if (s.kind === "open" && s.href) button = { label: "Register", href: s.href, primary: true };
     else if ((s.kind === "playing" || s.kind === "results") && s.href) button = { label: s.label, href: s.href };
     else if (s.kind === "closed" && soon) button = soon;

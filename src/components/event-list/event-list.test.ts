@@ -148,7 +148,10 @@ describe("event-list card footer", () => {
       return [
         foot.className.replace("foot ", ""),
         foot.querySelector(".st p")!.textContent!.replace(/\s+/g, " ").trim(),
-        button ? `${button.textContent} → ${button.getAttribute("href")}` : "no button",
+        button
+          ? `${button.textContent}${button.classList.contains("secondary") ? " (outline)" : ""} → ${button.getAttribute("href")}`
+          : "no button",
+        ...[...foot.querySelectorAll<HTMLAnchorElement>(".links a")].map((a) => `${a.textContent} → ${a.getAttribute("href")}`),
       ];
     });
 
@@ -162,9 +165,9 @@ describe("event-list card footer", () => {
     el.setAttribute("now", "2027-03-01T12:00:00Z");
     // Upcoming events come first, finished ones after.
     expect(footers(el)).toEqual([
-      ["is-soon", "Registration opens Mar 15 9:00 AM ET", "View → /events/2027/a"],
-      ["is-soon", "Registration opens Mar 15 9:00 AM ET", "View → /events/2027/b"],
-      ["is-done", "Results posted", "View → /events/2027/c"],
+      ["is-soon", "Registration opens Mar 15 9:00 AM ET", "View (outline) → /events/2027/a"],
+      ["is-soon", "Registration opens Mar 15 9:00 AM ET", "View (outline) → /events/2027/b"],
+      ["is-done", "Results posted", "View (outline) → /events/2027/c"],
     ]);
     el.setAttribute("now", "2027-04-01T12:00:00Z");
     expect(footers(el).slice(0, 2)).toEqual([
@@ -172,7 +175,55 @@ describe("event-list card footer", () => {
       ["is-open", "Registration open Closes May 23", "Register → /events/2027/b"],
     ]);
     el.setAttribute("now", "2027-06-01T12:00:00Z");
-    expect(footers(el)[0]).toEqual(["is-live", "In progress", "View → /events/2027/a"]);
+    expect(footers(el)[0]).toEqual(["is-live", "In progress", "View (outline) → /events/2027/a"]);
+  });
+
+  it("keeps a page's card to one button; without a page, the entry form and pairings stay reachable", async () => {
+    const extra = { entry_form_url: "https://files.example/entry.pdf" };
+    vi.mocked(searchEvents).mockResolvedValue({
+      ...season("2027", 0),
+      events: [
+        stage(1, "2027-06-01", extra),
+        stage(2, "2027-06-02", extra),
+        stage(3, "2027-06-03", { cancelled: true }),
+        stage(4, "2027-06-04", { registration_starts_at: null, registration_ends_at: null }),
+      ],
+    });
+    const el = await mount();
+    el.links = { 1: "/events/2027/a" };
+    // Entries closed, the week before play: pairings are up.
+    el.setAttribute("now", "2027-05-28T12:00:00Z");
+    expect(footers(el)).toEqual([
+      ["is-closed", "Entries closed Pairings posted", "View (outline) → /events/2027/a"],
+      [
+        "is-closed",
+        "Entries closed Pairings posted",
+        "Pairings (outline) → https://www.golfgenius.com/pages/2",
+        "Entry information → https://files.example/entry.pdf",
+      ],
+      ["is-cancelled", "Cancelled", "no button"],
+      ["is-closed", "Upcoming", "no button", "Pairings → https://www.golfgenius.com/pages/4"],
+    ]);
+    el.setAttribute("now", "2027-06-02T12:00:00Z");
+    expect(footers(el)[1].slice(0, 3)).toEqual([
+      "is-live",
+      "In progress",
+      "Pairings & results (outline) → https://www.golfgenius.com/pages/2",
+    ]);
+  });
+
+  it("doesn't offer Register before Core has the entry form, as the event page doesn't", async () => {
+    vi.mocked(searchEvents).mockResolvedValue({
+      ...season("2027", 0),
+      events: [stage(1, "2027-06-01", { registration_url: null }), stage(2, "2027-06-02", { registration_url: null })],
+    });
+    const el = await mount();
+    el.links = { 1: "/events/2027/a" };
+    el.setAttribute("now", "2027-04-01T12:00:00Z");
+    expect(footers(el)).toEqual([
+      ["is-soon", "Registration opens soon", "View (outline) → /events/2027/a"],
+      ["is-soon", "Registration opens soon", "no button"],
+    ]);
   });
 
   it("without a page, links out only when there is somewhere to go", async () => {
@@ -184,7 +235,7 @@ describe("event-list card footer", () => {
     el.setAttribute("now", "2027-03-01T12:00:00Z");
     expect(footers(el)).toEqual([
       ["is-soon", "Registration opens Mar 15 9:00 AM ET", "no button"],
-      ["is-done", "Results posted", "Results → https://www.golfgenius.com/pages/2"],
+      ["is-done", "Results posted", "Results (outline) → https://www.golfgenius.com/pages/2"],
       ["is-done", "Completed", "no button"],
     ]);
     el.setAttribute("now", "2027-04-01T12:00:00Z");
@@ -203,7 +254,7 @@ describe("event-list card footer", () => {
       const el = await mount();
       el.links = { 1: "/events/2027/a" };
       el.removeAttribute("now");
-      expect(footers(el)[0][2]).toBe("View → /events/2027/a");
+      expect(footers(el)[0][2]).toBe("View (outline) → /events/2027/a");
       vi.setSystemTime(new Date("2027-03-15T13:00:30Z"));
       vi.advanceTimersByTime(60_000);
       expect(footers(el)[0][2]).toBe("Register → /events/2027/a");
