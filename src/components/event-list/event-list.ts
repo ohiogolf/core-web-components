@@ -103,7 +103,7 @@ export class EventList extends HTMLElement {
     // the page is open (entries open, play starts), the list redraws. Only
     // then, so focus inside the list isn't reset every minute.
     this.clock = setInterval(() => {
-      if (this.loaded && this.stage() !== this.stages) this.renderBody();
+      if (this.loaded && this.stage(this.now) !== this.stages) this.renderBody();
     }, 60_000);
   }
 
@@ -113,8 +113,7 @@ export class EventList extends HTMLElement {
   }
 
   /** Every event's stage at this moment, to tell when a redraw is due. */
-  private stage() {
-    const now = this.now;
+  private stage(now: Date) {
     return this.events.map((event) => `${status(event, now).kind}${pairings(event, now) ? "+" : ""}`).join();
   }
 
@@ -380,7 +379,7 @@ export class EventList extends HTMLElement {
   private renderBody() {
     if (this.getAttribute("data-state") !== "results") return;
     const now = this.now;
-    this.stages = this.stage();
+    this.stages = this.stage(now);
     const names = Object.fromEntries(this.organizations.map((org) => [org.short_name, org.name]));
     const shown = this.events.filter((event) => matches(event, this.filters, now, names));
     const plural = shown.length === 1 ? "event" : "events";
@@ -396,7 +395,13 @@ export class EventList extends HTMLElement {
       body.innerHTML = `<div class="note"><p><b>No events match.</b> Try more organizations, or clear the filters.</p><button type="button" class="btn secondary" data-clear>Clear filters</button></div>`;
       return;
     }
+    // A redraw replaces every card; put keyboard focus back on the same
+    // link so a stage change elsewhere doesn't drop the visitor's place.
+    const focused = this.shadowRoot!.activeElement?.closest<HTMLElement>(".body a");
+    const card = focused?.closest<HTMLElement>("[data-event]")?.dataset.event;
+    const which = focused?.classList.contains("btn") ? "a.btn" : ".name a";
     body.innerHTML = this.list(shown, now);
+    if (card) body.querySelector<HTMLElement>(`[data-event="${card}"] ${which}`)?.focus({ preventScroll: true });
   }
 
   // The season by month, every event on its own row.
@@ -426,7 +431,7 @@ export class EventList extends HTMLElement {
       .join(" · ");
     const notice = event.notice?.trim();
     return `
-      <li class="row">
+      <li class="row" data-event="${event.id}">
         <div class="top">
         <time class="date" datetime="${escape(event.starts_on)}"><span>${month}</span><b>${day}</b></time>
         <div class="main">
@@ -509,8 +514,6 @@ export class EventList extends HTMLElement {
     if (!page && soon && s.kind !== "closed") links.push(`<a href="${escape(soon.href)}">${soon.label}</a>`);
     if (!page && entry) links.push(`<a href="${escape(entry)}">Entry information</a>`);
     const mark = tone === "done" ? icon("flag") : `<span class="dot"></span>`;
-    // "View" alone says little to a screen reader; name the event too.
-    const label = escape(`${button?.label}: ${event.name}, ${venue(event)}, ${dateRange(event)}`);
     return `<div class="foot is-${tone}">
           <div class="st">
             <p>${mark}<span><b>${escape(text)}</b>${note ? ` <small>${escape(note)}</small>` : ""}</span></p>
@@ -518,7 +521,8 @@ export class EventList extends HTMLElement {
           </div>
           ${
             button
-              ? `<a class="btn${button.primary ? "" : " secondary"}" href="${escape(button.href)}" aria-label="${label}">${escape(button.label)}</a>`
+              ? // "View" alone says little to a screen reader; name the event too.
+                `<a class="btn${button.primary ? "" : " secondary"}" href="${escape(button.href)}" aria-label="${escape(`${button.label}: ${event.name}, ${venue(event)}, ${dateRange(event)}`)}">${escape(button.label)}</a>`
               : ""
           }
         </div>`;

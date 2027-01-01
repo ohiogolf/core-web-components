@@ -262,4 +262,33 @@ describe("event-list card footer", () => {
       vi.useRealTimers();
     }
   });
+
+  it("leaves the cards alone while nothing changes, keeps focus through a redraw, and stops on removal", async () => {
+    vi.mocked(searchEvents).mockResolvedValue({
+      ...season("2027", 0),
+      events: [stage(1, "2027-06-01"), stage(2, "2027-06-02")],
+    });
+    vi.useFakeTimers({ toFake: ["setInterval", "clearInterval", "Date"] });
+    try {
+      vi.setSystemTime(new Date("2027-03-15T12:50:00Z"));
+      const el = await mount();
+      el.links = { 1: "/events/2027/a", 2: "/events/2027/b" };
+      el.removeAttribute("now");
+      const before = root(el).querySelector(".row");
+      vi.advanceTimersByTime(60_000);
+      expect(root(el).querySelector(".row")).toBe(before);
+
+      root(el).querySelector<HTMLElement>('[data-event="2"] a.btn')!.focus();
+      vi.setSystemTime(new Date("2027-03-15T13:00:30Z"));
+      vi.advanceTimersByTime(60_000);
+      expect(root(el).querySelector(".row")).not.toBe(before);
+      expect(root(el).activeElement?.closest("[data-event]")?.getAttribute("data-event")).toBe("2");
+      expect(root(el).activeElement?.textContent).toBe("Register");
+
+      el.remove();
+      expect(vi.getTimerCount()).toBe(0);
+    } finally {
+      vi.useRealTimers();
+    }
+  });
 });
