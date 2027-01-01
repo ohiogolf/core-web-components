@@ -192,7 +192,7 @@ export const styles = `
   .st { display: grid; gap: 2px; }
   .st > p:first-child { display: flex; align-items: center; gap: 8px; color: var(--_ink); }
   .st b { font-weight: 600; }
-  .st small { margin-left: 4px; color: var(--_muted); font-size: 13px; }
+  .st small { margin-left: 4px; color: var(--_text); font-size: 13px; }
   .st .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--_mark); }
   .st .icon { margin: 0; color: var(--_mark); }
   .links { display: flex; flex-wrap: wrap; gap: 2px 14px; padding-left: 16px; font-size: 13px; font-weight: 600; }
