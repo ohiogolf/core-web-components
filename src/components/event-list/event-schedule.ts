@@ -233,7 +233,12 @@ export function matches(
   if (filters.year && !event.starts_on.startsWith(filters.year)) return false;
   if (filters.usga === "only" && !event.usga) return false;
   if (filters.usga === "exclude" && event.usga) return false;
-  if (filters.openOnly && status(event, now).kind !== "open") return false;
+  if (filters.openOnly) {
+    // Open means someone can enter: without Core's link the card says
+    // "Registration opens soon", so it doesn't belong here.
+    const s = status(event, now);
+    if (s.kind !== "open" || !s.href) return false;
+  }
   if (filters.gender === "men" && !event.mens) return false;
   if (filters.gender === "women" && !event.womens) return false;
   if (filters.birthdate) {

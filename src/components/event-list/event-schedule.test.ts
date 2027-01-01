@@ -125,6 +125,15 @@ describe("matches", () => {
     expect(matches(cdga, base, now)).toBe(true);
   });
 
+  it("lists as open only events someone can enter now", () => {
+    const april = new Date("2027-04-01T12:00:00Z");
+    const open = { ...base, openOnly: true };
+    const withLink = event({ registration_url: "https://example.com/r" });
+    // Core's dates say open, but the card says "opens soon" without a link.
+    expect([withLink, event()].map((e) => matches(e, open, april))).toEqual([true, false]);
+    expect(matches(withLink, open, new Date("2027-03-01T12:00:00Z"))).toBe(false);
+  });
+
   it("includes, isolates or hides USGA qualifiers", () => {
     const usga = event({ usga: true });
     const oga = event();
