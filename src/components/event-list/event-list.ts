@@ -54,7 +54,8 @@ export class EventList extends HTMLElement {
 
   /**
    * Event pages on the host site, by Core event ID. Names link there, and so
-   * does a finished event's Results button (to the page's `#results`).
+   * do the Register button while entries are open and a finished event's
+   * Results button (to the page's `#results`).
    */
   get links() {
     return this.eventLinks;
@@ -454,10 +455,12 @@ export class EventList extends HTMLElement {
       main = `<a class="btn secondary" href="${escape(soon.href)}">${soon.label}</a>`;
     } else if ((s.kind === "open" || s.kind === "results" || s.kind === "playing") && s.href) {
       const kind = s.kind === "open" ? "btn" : "btn secondary";
-      // A finished event's results open on the host's event page when it has
-      // one; that page links on to Golf Genius or shows the scanned sheet.
-      const page = s.kind === "results" ? safeUrl(this.links[event.id]) : undefined;
-      const href = page ? `${page}#results` : s.href;
+      // When the host has a page for the event, Register and Results open it:
+      // the page shows eligibility and deadlines before the entry form, and
+      // the results with a link on to Golf Genius or the scanned sheet.
+      // Pairings and live scoring still go straight to Golf Genius.
+      const page = s.kind === "playing" ? undefined : safeUrl(this.links[event.id]);
+      const href = page ? (s.kind === "results" ? `${page}#results` : page) : s.href;
       main = `<a class="${kind}" href="${escape(href)}">${escape(s.label)}</a>${detail}`;
     } else if (s.kind !== "none") {
       const label = s.kind === "open" ? "Entries open" : s.label;
