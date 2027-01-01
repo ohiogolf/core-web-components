@@ -35,6 +35,7 @@ const ICON_PATHS = {
   age: '<path d="M3 13.5h10M4 13.5V8.5h8v5M8 8.5V6M8 2.5c.8 1 .8 1.8 0 2.4-.8-.6-.8-1.4 0-2.4z"/>',
   handicap: '<path d="M2.5 13.5h11M4 11l3-3.5 2.5 2L13 4.5M10.5 4.5H13V7"/>',
   notice: '<path d="M3 6.5h2.5L11 3.5v9l-5.5-3H3zM5.5 9.5l1 3.5M13 6.5v3"/>',
+  flag: '<path d="M4 14V2.5M4 3h7.5l-1.8 2.7L11.5 8.5H4"/>',
 };
 const icon = (name: keyof typeof ICON_PATHS) =>
   `<svg class="icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">${ICON_PATHS[name]}</svg>`;
@@ -53,9 +54,10 @@ export class EventList extends HTMLElement {
   private eventLinks: Record<number, string> = {};
 
   /**
-   * Event pages on the host site, by Core event ID. Names link there, and so
-   * do the Register button while entries are open and a finished event's
-   * Results button (to the page's `#results`).
+   * Event pages on the host site, by Core event ID. An event with a page
+   * sends every action there: its name, and the card's one button ("View",
+   * or "Register" while entries are open). The page leads on to the entry
+   * form or the results.
    */
   get links() {
     return this.eventLinks;
@@ -74,6 +76,8 @@ export class EventList extends HTMLElement {
   private loaded = false;
   // Bumped by every load, so a slow response for an older season is dropped.
   private request = 0;
+  private clock?: ReturnType<typeof setInterval>;
+  private stages = "";
   private wired = false;
 
   constructor() {
@@ -95,10 +99,23 @@ export class EventList extends HTMLElement {
     this.filters = this.startingFilters();
     this.wireTools();
     this.load();
+    // Buttons follow the visitor's clock: when an event's stage changes while
+    // the page is open (entries open, play starts), the list redraws. Only
+    // then, so focus inside the list isn't reset every minute.
+    this.clock = setInterval(() => {
+      if (this.loaded && this.stage() !== this.stages) this.renderBody();
+    }, 60_000);
   }
 
   disconnectedCallback() {
     this.request++;
+    clearInterval(this.clock);
+  }
+
+  /** Every event's stage at this moment, to tell when a redraw is due. */
+  private stage() {
+    const now = this.now;
+    return this.events.map((event) => `${status(event, now).kind}${pairings(event, now) ? "+" : ""}`).join();
   }
 
   attributeChangedCallback() {
@@ -363,6 +380,7 @@ export class EventList extends HTMLElement {
   private renderBody() {
     if (this.getAttribute("data-state") !== "results") return;
     const now = this.now;
+    this.stages = this.stage();
     const names = Object.fromEntries(this.organizations.map((org) => [org.short_name, org.name]));
     const shown = this.events.filter((event) => matches(event, this.filters, now, names));
     const plural = shown.length === 1 ? "event" : "events";
@@ -409,6 +427,7 @@ export class EventList extends HTMLElement {
     const notice = event.notice?.trim();
     return `
       <li class="row">
+        <div class="top">
         <time class="date" datetime="${escape(event.starts_on)}"><span>${month}</span><b>${day}</b></time>
         <div class="main">
           <p class="kicker">
@@ -433,7 +452,8 @@ export class EventList extends HTMLElement {
           }
           ${notice ? `<p class="notice">${icon("notice")}<span>${escape(notice)}</span></p>` : ""}
         </div>
-        <div class="act">${this.action(event, now)}</div>
+        </div>
+        ${this.foot(event, now)}
       </li>`;
   }
 
@@ -445,31 +465,59 @@ export class EventList extends HTMLElement {
     return `<h3 class="name">${href ? `<a href="${escape(href)}" aria-label="${label}">${text}</a>` : text}</h3>`;
   }
 
-  private action(event: CoreEvent, now: Date) {
+  /**
+   * The card's footer: where the event stands, tinted by state, and at most
+   * one button. With a host page the button always opens it; without one it
+   * goes to Core's registration or Golf Genius link, when there is one.
+   */
+  private foot(event: CoreEvent, now: Date) {
     const s = status(event, now);
-    const detail = "detail" in s && s.detail ? `<small>${escape(s.detail)}</small>` : "";
     const soon = pairings(event, now);
-    let main = "";
-    if (s.kind === "closed" && soon) {
-      // Once entries close, the week's pairings are what golfers come for.
-      main = `<a class="btn secondary" href="${escape(soon.href)}">${soon.label}</a>`;
-    } else if ((s.kind === "open" || s.kind === "results" || s.kind === "playing") && s.href) {
-      const kind = s.kind === "open" ? "btn" : "btn secondary";
-      // When the host has a page for the event, Register and Results open it:
-      // the page shows eligibility and deadlines before the entry form, and
-      // the results with a link on to Golf Genius or the scanned sheet.
-      // Pairings and live scoring still go straight to Golf Genius.
-      const page = s.kind === "playing" ? undefined : safeUrl(this.links[event.id]);
-      const href = page ? (s.kind === "results" ? `${page}#results` : page) : s.href;
-      main = `<a class="${kind}" href="${escape(href)}">${escape(s.label)}</a>${detail}`;
-    } else if (s.kind !== "none") {
-      const label = s.kind === "open" ? "Entries open" : s.label;
-      main = `<span class="btn off">${escape(label)}</span>${detail}`;
-    }
+    const page = safeUrl(this.links[event.id]);
+    const [tone, text, note] = ((): [string, string, string?] => {
+      switch (s.kind) {
+        case "opens":
+          return ["soon", `Registration ${s.label.replace(/^Opens/, "opens")}`, s.detail.replace(/^at /, "")];
+        case "open":
+          return ["open", "Registration open", s.detail];
+        case "closed":
+          return ["closed", "Entries closed", soon ? "Pairings posted" : undefined];
+        case "playing":
+          return ["live", "In progress"];
+        case "results":
+          return ["done", "Results posted"];
+        case "finished":
+          return ["done", "Completed"];
+        case "cancelled":
+          return ["cancelled", "Cancelled"];
+        default:
+          return ["closed", "Upcoming"];
+      }
+    })();
+    let button: { label: string; href: string; primary?: boolean } | undefined;
+    if (page) button = { label: s.kind === "open" ? "Register" : "View", href: page, primary: s.kind === "open" };
+    else if (s.kind === "open" && s.href) button = { label: "Register", href: s.href, primary: true };
+    else if ((s.kind === "playing" || s.kind === "results") && s.href) button = { label: s.label, href: s.href };
+    else if (s.kind === "closed" && soon) button = soon;
+    // The event's own page carries its entry form and pairings; without one
+    // they stay as small links in the footer.
     const links: string[] = [];
     const entry = safeUrl(event.entry_form_url);
-    if (soon && s.kind !== "closed") links.push(`<a href="${escape(soon.href)}">${soon.label}</a>`);
-    if (entry) links.push(`<a href="${escape(entry)}">Entry information</a>`);
-    return main + (links.length ? `<p class="links">${links.join("")}</p>` : "");
+    if (!page && soon && s.kind !== "closed") links.push(`<a href="${escape(soon.href)}">${soon.label}</a>`);
+    if (!page && entry) links.push(`<a href="${escape(entry)}">Entry information</a>`);
+    const mark = tone === "done" ? icon("flag") : `<span class="dot"></span>`;
+    // "View" alone says little to a screen reader; name the event too.
+    const label = escape(`${button?.label}: ${event.name}, ${venue(event)}, ${dateRange(event)}`);
+    return `<div class="foot is-${tone}">
+          <div class="st">
+            <p>${mark}<span><b>${escape(text)}</b>${note ? ` <small>${escape(note)}</small>` : ""}</span></p>
+            ${links.length ? `<p class="links">${links.join("")}</p>` : ""}
+          </div>
+          ${
+            button
+              ? `<a class="btn${button.primary ? "" : " secondary"}" href="${escape(button.href)}" aria-label="${label}">${escape(button.label)}</a>`
+              : ""
+          }
+        </div>`;
   }
 }

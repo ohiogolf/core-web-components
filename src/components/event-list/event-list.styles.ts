@@ -113,34 +113,26 @@ export const styles = `
   .note b { color: var(--_ink); }
   .note .btn { margin-top: 16px; }
 
-  /* Actions */
-  .act { display: grid; justify-items: center; gap: 4px; align-content: start; }
-  .act small { color: var(--_muted); font-size: 13px; }
-  .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; padding-top: 4px; font-size: 13px; font-weight: 600; }
+  /* Buttons */
   .btn {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: 152px;
-    min-height: 44px;
-    padding: 8px 20px;
+    min-width: 112px;
+    min-height: 40px;
+    padding: 0 18px;
     border: 0;
-    border-radius: var(--_radius);
+    border-radius: 10px;
     background: var(--_accent);
     color: #fff;
-    font-size: 15px;
+    font-size: 14px;
     font-weight: 700;
+    white-space: nowrap;
     cursor: pointer;
   }
   a.btn:hover { background: var(--_accent-hover); text-decoration: none; }
   .btn.secondary { background: #fff; color: var(--_heading); box-shadow: inset 0 0 0 1.5px var(--_heading); }
   a.btn.secondary:hover, a.btn.secondary:focus-visible { background: var(--_panel); color: var(--_heading); }
-  .btn.off {
-    background: #f1f3f2;
-    color: var(--_text);
-    box-shadow: inset 0 0 0 1px var(--_line);
-    cursor: default;
-  }
 
   /* Shared row: date block, details, action */
   .month { padding-top: 32px; }
@@ -151,14 +143,41 @@ export const styles = `
     font-weight: 700;
     line-height: 1.3;
   }
-  .row {
+  /* Each event is a card; its footer says where it stands, tinted by state,
+     with the one button that acts on it. */
+  .rows { display: grid; gap: 14px; }
+  .row { overflow: hidden; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px var(--_line); }
+  .top {
     display: grid;
-    grid-template-columns: 56px 1fr auto;
+    grid-template-columns: 56px 1fr;
     gap: 20px;
     align-items: start;
-    padding: 20px 0;
-    border-top: 1px solid var(--_line);
+    padding: 18px 20px;
   }
+  .foot {
+    --_tint: #faf8f3;
+    --_mark: #9aa1a7;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 56px;
+    padding: 8px 12px 8px 20px;
+    border-top: 1px solid var(--_line);
+    background: var(--_tint);
+    font-size: 14px;
+  }
+  .foot.is-soon { --_tint: #f7f1e3; --_mark: #c9a44c; }
+  .foot.is-open, .foot.is-live { --_tint: #eaf2fc; --_mark: var(--_accent); }
+  .foot.is-done { --_tint: #edf1f7; --_mark: var(--_heading); }
+  .foot.is-cancelled { --_mark: #a1251b; }
+  .st { display: grid; gap: 2px; }
+  .st > p:first-child { display: flex; align-items: center; gap: 8px; color: var(--_ink); }
+  .st b { font-weight: 600; }
+  .st small { margin-left: 4px; color: var(--_muted); font-size: 13px; }
+  .st .dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--_mark); }
+  .st .icon { margin: 0; color: var(--_mark); }
+  .links { display: flex; flex-wrap: wrap; gap: 2px 14px; padding-left: 16px; font-size: 13px; font-weight: 600; }
   .date {
     display: flex;
     flex-direction: column;
@@ -198,8 +217,8 @@ export const styles = `
   .notice span { white-space: pre-line; }
   .notice .icon { width: 14px; height: 14px; margin-top: 2px; color: #a8661a; }
   @media (max-width: 700px) {
-    .row { grid-template-columns: 56px 1fr; gap: 16px; }
-    .row .act { grid-column: 2; justify-items: start; }
+    .top { grid-template-columns: 48px 1fr; gap: 14px; padding: 16px; }
+    .foot { padding: 8px 8px 8px 16px; }
     .fields { grid-template-columns: 1fr 1fr; }
     /* One swipeable row of chips, faded at the edge while more sit past it. */
     .chips {
@@ -214,7 +233,6 @@ export const styles = `
     .chips::-webkit-scrollbar { display: none; }
     .chips button { flex: none; }
     .bar { grid-template-columns: 1fr auto; justify-content: stretch; }
-    .links { justify-content: flex-start; }
   }
   @media (max-width: 360px) {
     .fields { grid-template-columns: 1fr; }

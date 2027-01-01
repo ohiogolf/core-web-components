@@ -133,53 +133,82 @@ describe("event-list season loading", () => {
   });
 });
 
-describe("event-list results button", () => {
-  it("opens the host's event page when it has one, and Core's link otherwise", async () => {
-    const finished = (id: number) => ({
-      ...event(id, "2027-06-01"),
-      pairings_results_url: `https://www.golfgenius.com/pages/${id}`,
+describe("event-list card footer", () => {
+  const stage = (id: number, starts_on: string, extra: Partial<CoreEvent> = {}): CoreEvent => ({
+    ...event(id, starts_on),
+    registration_starts_at: "2027-03-15T13:00:00Z",
+    registration_ends_at: "2027-05-24T03:59:00Z",
+    registration_url: `https://register.example/${id}`,
+    pairings_results_url: `https://www.golfgenius.com/pages/${id}`,
+    ...extra,
+  });
+  const footers = (el: EventList) =>
+    [...root(el).querySelectorAll<HTMLElement>(".foot")].map((foot) => {
+      const button = foot.querySelector<HTMLAnchorElement>("a.btn");
+      return [
+        foot.className.replace("foot ", ""),
+        foot.querySelector(".st p")!.textContent!.replace(/\s+/g, " ").trim(),
+        button ? `${button.textContent} → ${button.getAttribute("href")}` : "no button",
+      ];
     });
+
+  it("sends every stage of an event with a page to that page, and states the stage", async () => {
     vi.mocked(searchEvents).mockResolvedValue({
       ...season("2027", 0),
-      events: [finished(1), finished(2)],
+      events: [stage(1, "2027-06-01"), stage(2, "2027-06-02"), stage(3, "2027-02-03")],
     });
     const el = await mount();
-    el.setAttribute("now", "2027-07-01T12:00:00Z");
-    el.links = { 1: "/events/2027/ohio-amateur-championship" };
-    const buttons = [...root(el).querySelectorAll<HTMLAnchorElement>(".act a.btn")];
-    expect(buttons.map((b) => [b.textContent, b.getAttribute("href")])).toEqual([
-      ["Results", "/events/2027/ohio-amateur-championship#results"],
-      ["Results", "https://www.golfgenius.com/pages/2"],
+    el.links = { 1: "/events/2027/a", 2: "/events/2027/b", 3: "/events/2027/c" };
+    el.setAttribute("now", "2027-03-01T12:00:00Z");
+    // Upcoming events come first, finished ones after.
+    expect(footers(el)).toEqual([
+      ["is-soon", "Registration opens Mar 15 9:00 AM ET", "View → /events/2027/a"],
+      ["is-soon", "Registration opens Mar 15 9:00 AM ET", "View → /events/2027/b"],
+      ["is-done", "Results posted", "View → /events/2027/c"],
+    ]);
+    el.setAttribute("now", "2027-04-01T12:00:00Z");
+    expect(footers(el).slice(0, 2)).toEqual([
+      ["is-open", "Registration open Closes May 23", "Register → /events/2027/a"],
+      ["is-open", "Registration open Closes May 23", "Register → /events/2027/b"],
+    ]);
+    el.setAttribute("now", "2027-06-01T12:00:00Z");
+    expect(footers(el)[0]).toEqual(["is-live", "In progress", "View → /events/2027/a"]);
+  });
+
+  it("without a page, links out only when there is somewhere to go", async () => {
+    vi.mocked(searchEvents).mockResolvedValue({
+      ...season("2027", 0),
+      events: [stage(1, "2027-06-01"), stage(2, "2027-02-02"), stage(3, "2027-02-03", { pairings_results_url: null })],
+    });
+    const el = await mount();
+    el.setAttribute("now", "2027-03-01T12:00:00Z");
+    expect(footers(el)).toEqual([
+      ["is-soon", "Registration opens Mar 15 9:00 AM ET", "no button"],
+      ["is-done", "Results posted", "Results → https://www.golfgenius.com/pages/2"],
+      ["is-done", "Completed", "no button"],
+    ]);
+    el.setAttribute("now", "2027-04-01T12:00:00Z");
+    expect(footers(el)[0]).toEqual([
+      "is-open",
+      "Registration open Closes May 23",
+      "Register → https://register.example/1",
     ]);
   });
-});
 
-describe("event-list register button", () => {
-  it("opens the host's event page while entries are open, and the entry form otherwise", async () => {
-    const open = (id: number) => ({
-      ...event(id, "2027-06-01"),
-      registration_starts_at: "2027-03-15T13:00:00Z",
-      registration_ends_at: "2027-05-24T03:59:00Z",
-      registration_url: `https://register.example/${id}`,
-    });
-    const playing = {
-      ...event(3, "2027-04-01"),
-      ends_on: "2027-04-03",
-      pairings_results_url: "https://www.golfgenius.com/pages/3",
-    };
-    vi.mocked(searchEvents).mockResolvedValue({
-      ...season("2027", 0),
-      events: [playing, open(1), open(2)],
-    });
-    const el = await mount();
-    el.setAttribute("now", "2027-04-02T12:00:00Z");
-    el.links = { 1: "/events/2027/ohio-amateur-qualifier", 3: "/events/2027/live-event" };
-    const buttons = [...root(el).querySelectorAll<HTMLAnchorElement>(".act a.btn")];
-    expect(buttons.map((b) => [b.textContent, b.getAttribute("href")])).toEqual([
-      // A page doesn't take over pairings and live scoring.
-      ["Pairings & results", "https://www.golfgenius.com/pages/3"],
-      ["Register", "/events/2027/ohio-amateur-qualifier"],
-      ["Register", "https://register.example/2"],
-    ]);
+  it("redraws on its own when an event's stage changes while the page is open", async () => {
+    vi.mocked(searchEvents).mockResolvedValue({ ...season("2027", 0), events: [stage(1, "2027-06-01")] });
+    vi.useFakeTimers({ toFake: ["setInterval", "clearInterval", "Date"] });
+    try {
+      vi.setSystemTime(new Date("2027-03-15T12:59:00Z"));
+      const el = await mount();
+      el.links = { 1: "/events/2027/a" };
+      el.removeAttribute("now");
+      expect(footers(el)[0][2]).toBe("View → /events/2027/a");
+      vi.setSystemTime(new Date("2027-03-15T13:00:30Z"));
+      vi.advanceTimersByTime(60_000);
+      expect(footers(el)[0][2]).toBe("Register → /events/2027/a");
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });
