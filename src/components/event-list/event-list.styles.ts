@@ -109,6 +109,24 @@ export const styles = `
   [aria-invalid] { border-color: #b3261e !important; }
   .hint:empty { display: none; }
   .count { padding: 16px 0 4px; color: var(--_muted); font-size: 13px; }
+  .loading {
+    display: grid;
+    justify-items: center;
+    gap: 16px;
+    padding: 72px 0;
+    color: var(--_muted);
+    font-size: 15px;
+  }
+  .spinner {
+    width: 48px;
+    height: 48px;
+    border: 4px solid var(--_line);
+    border-top-color: var(--_heading);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @media (prefers-reduced-motion: reduce) { .spinner { animation-duration: 2.4s; } }
   .note { padding: 48px 0; text-align: center; color: var(--_muted); }
   .note b { color: var(--_ink); }
   .note .btn { margin-top: 16px; }

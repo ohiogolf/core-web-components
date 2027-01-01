@@ -48,6 +48,10 @@ const DISTANCES = [150, 100, 50, 25, 10, 5];
  * `organization` (comma-separated short names), `usga` ("true" for only USGA
  * qualifiers, "false" to hide them) and `year`.
  */
+// Sized like the cards it stands in for, so the page doesn't look empty
+// while a season loads.
+const LOADING = `<div class="loading" role="status"><span class="spinner" aria-hidden="true"></span><p>Loading events…</p></div>`;
+
 export class EventList extends HTMLElement {
   static observedAttributes = ["now"];
 
@@ -91,7 +95,7 @@ export class EventList extends HTMLElement {
       <style>${styles}</style>
       <div class="tools" part="tools"></div>
       <p class="count" aria-live="polite"></p>
-      <div class="body"><p class="note">Loading events…</p></div>
+      <div class="body">${LOADING}</div>
     `;
     // Reconnecting starts over, so the filters are drawn again.
     this.loaded = false;
@@ -151,7 +155,7 @@ export class EventList extends HTMLElement {
     this.shadowRoot!.querySelector(".count")!.textContent = "";
     const body = this.shadowRoot!.querySelector<HTMLElement>(".body")!;
     body.setAttribute("aria-busy", "true");
-    body.innerHTML = `<p class="note">Loading events…</p>`;
+    body.innerHTML = LOADING;
     try {
       const response = await searchEvents(this.baseUrl, { year: this.filters.year });
       if (id !== this.request) return;
